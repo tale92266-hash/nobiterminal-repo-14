@@ -248,6 +248,36 @@ MD5sum: cdcba24aca75c41fa62488a7c1814a7b
 SHA1: 9a0c08f64eec3786c8d9fc64f2b561277af2cd5b
 SHA256: da57c75cb1436e406cb340ccfad5b3475efba544f2c26221e49b64085214f095
 
+Package: ollama-backend-vulkan
+Architecture: aarch64
+Installed-Size: 25664
+Maintainer: @termux
+Version: 0.40.21-1
+Homepage: https://ollama.com/
+Depends: ollama (= 0.40.21-1)
+Recommends: vulkan-loader
+Suggests: vulkan-loader-generic, mesa-vulkan-icd-freedreno
+Description: Vulkan Backend for Ollama
+Filename: ./ollama-backend-vulkan_0.40.21-1_aarch64.deb
+Size: 2797660
+MD5sum: aa3a1a1c39bc1cce63708a840c381a58
+SHA1: 5b4cccc861dea0756ff39213a7c9a8d5e61cee06
+SHA256: 932b95f0c15e991a99f496d202a90a28d976f8defb825a7c619994d07a381a98
+
+Package: ollama
+Architecture: aarch64
+Installed-Size: 63688
+Maintainer: @termux
+Version: 0.40.21-1
+Homepage: https://ollama.com/
+Depends: libandroid-spawn, libc++
+Description: Get up and running with large language models
+Filename: ./ollama_0.40.21-1_aarch64.deb
+Size: 14485728
+MD5sum: c9579135ee8d2fb6ff24850e2659264c
+SHA1: a497893b66beebe2e692fe40396373eb76c1a152
+SHA256: 7ed4dc350aea803fc96567c4985e99d9a76dbbca2570e4cb8fcfa9a2bb2f83a5
+
 Package: python-tkinter
 Architecture: aarch64
 Installed-Size: 2704
@@ -277,6 +307,19 @@ MD5sum: cc9c4684e2a3e635aa71be39a7127568
 SHA1: f518675215115dea620a0f274e3bc1104cbb3131
 SHA256: b135fe805ededd1cf9a5a971d46eaa9deeb614d11b336b6257d739b069ad038a
 
+Package: sftpgo
+Architecture: aarch64
+Installed-Size: 87712
+Maintainer: @termux
+Version: 2.8.0-1
+Homepage: https://sftpgo.com/
+Description: Full-featured and highly configurable SFTP, HTTP/S, FTP/S and WebDAV server
+Filename: ./sftpgo_2.8.0-1_aarch64.deb
+Size: 17471548
+MD5sum: 2a48d01dca16d2351d2ba004a9c581b4
+SHA1: 67997d6feb2a05ad21321805673b40dc17adeb59
+SHA256: 3b79ba6b35fbb01ae9331b9dbc6c82c9f9ef57f5c6da1117f1a415751ffadf68
+
 Package: tk
 Architecture: aarch64
 Installed-Size: 6964
@@ -290,6 +333,19 @@ Size: 2197896
 MD5sum: 90d6d1a982d2c81cfd3e363e68a58eaf
 SHA1: cb6d8e0ac2c41527d233159a48ccd9e66651243a
 SHA256: d5069d5d3da37713f57f4c956f4faa4a34810d96250793bce988d03abb2d09c5
+
+Package: turbo
+Architecture: aarch64
+Installed-Size: 57420
+Maintainer: @xingguangcuican6666
+Version: 2.11.14-1
+Homepage: https://turborepo.dev/
+Description: High-performance build system for JS/TS
+Filename: ./turbo_2.11.14-1_aarch64.deb
+Size: 16562560
+MD5sum: 183de0749c829ad03901bab747626361
+SHA1: 168d0599a2a0ae21e18351681c1035ada172c43c
+SHA256: 7f80994132f30e3eff053d313376a7ca2b10b9789ab63ace3f84a5de9843f441
 
 Package: z3
 Architecture: aarch64

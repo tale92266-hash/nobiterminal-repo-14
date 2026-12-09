@@ -1,3 +1,17 @@
+Package: atuin
+Architecture: aarch64
+Installed-Size: 58088
+Maintainer: @termux
+Version: 18.26.0-1
+Homepage: https://atuin.sh/
+Depends: openssl
+Description: Magical shell history
+Filename: ./atuin_18.26.0-1_aarch64.deb
+Size: 14492944
+MD5sum: c4b4acd471d805db2390870a4395e414
+SHA1: 67d96157839eaa6fd7bb114733ab057c0851e440
+SHA256: 165699803fcc10c668b43cb932904af65ed4018e699eb5a89ffc99654ff984e5
+
 Package: bash-completion
 Architecture: all
 Installed-Size: 2768
@@ -92,6 +106,20 @@ Size: 7241688
 MD5sum: 9c76bd6e4a001ac2937f06934a9881ef
 SHA1: 68b7bce84847ca0ac16956b75e128c171415a964
 SHA256: 9d623fdf0b382fc69992c8f313fd7d2e98fd6195546f77c66e1e77fef9b4e451
+
+Package: hugo
+Architecture: aarch64
+Installed-Size: 67208
+Maintainer: @termux
+Version: 0.172.0-1
+Homepage: https://gohugo.io/
+Depends: libc++
+Description: A fast and flexible static site generator
+Filename: ./hugo_0.172.0-1_aarch64.deb
+Size: 14452332
+MD5sum: db15029aa97a69b6b8ddc006727d9951
+SHA1: 50fab189ec33d0e150cbf2e16268ff7b2cdd8153
+SHA256: 2677ff0eeecb977f67d60c0b3478f324c61e5c80280222aed111496310b446cd
 
 Package: jujutsu
 Architecture: aarch64
@@ -262,3 +290,17 @@ Size: 2197896
 MD5sum: 90d6d1a982d2c81cfd3e363e68a58eaf
 SHA1: cb6d8e0ac2c41527d233159a48ccd9e66651243a
 SHA256: d5069d5d3da37713f57f4c956f4faa4a34810d96250793bce988d03abb2d09c5
+
+Package: z3
+Architecture: aarch64
+Installed-Size: 56080
+Maintainer: @termux
+Version: 5.5.0-1
+Homepage: https://github.com/Z3Prover/z3
+Depends: libc++
+Description: Z3 is a theorem prover from Microsoft Research
+Filename: ./z3_5.5.0-1_aarch64.deb
+Size: 14255828
+MD5sum: 2ba865d6004876915f1fb68c19ab58fe
+SHA1: 8d963f2540d3559e1ff5d7f266616b52677bff63
+SHA256: 83f24a6c63cfb567039c9c98a8d41cc4c6647cbf48fd06e7b1592b5ad874a9e9

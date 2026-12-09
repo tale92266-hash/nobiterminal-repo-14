@@ -39,6 +39,21 @@ MD5sum: da80596fba51a19cda4cbfcb6f78ae15
 SHA1: 5ad86ae479e4bbeee1a819579da051f28a65be04
 SHA256: c4b73dc65014dc4f8aa4ed2bb4ce0b904c77539ffd4b52adb3d61b9ac6b5efd1
 
+Package: clvk
+Architecture: aarch64
+Installed-Size: 92080
+Maintainer: @termux
+Version: 0.0.20261128.125326-1
+Homepage: https://github.com/kpet/clvk
+Depends: libc++, vulkan-loader
+Recommends: ocl-icd
+Description: Experimental implementation of OpenCL on Vulkan
+Filename: ./clvk_0.0.20261128.125326-1_aarch64.deb
+Size: 22203832
+MD5sum: 9dd2c30a6de7ec85de8eb76eac7d5e04
+SHA1: b1f0818ad970245526b45fe0bd99ec39db8f9a1f
+SHA256: 2b2662546ff440ebcabaa9fdfd5a05b52977ab6932689b37dc51ef52a849e281
+
 Package: crawl
 Architecture: aarch64
 Installed-Size: 27164
@@ -66,6 +81,19 @@ Size: 70608
 MD5sum: fd1596af4ea0432067061801777cf656
 SHA1: d17c0d833dccf430e5223ed008ab7b84c7f93d4e
 SHA256: 21cd0fe2d77e352db7907f622347c298e5f57e4d49bdb9f99827f890689f1b48
+
+Package: dnscontrol
+Architecture: aarch64
+Installed-Size: 164876
+Maintainer: Izumi Sena Sora <info@unordinary.eu.org>
+Version: 5.12.0-1
+Homepage: https://dnscontrol.org/
+Description: Infrastructure as code for DNS!
+Filename: ./dnscontrol_5.12.0-1_aarch64.deb
+Size: 22500104
+MD5sum: f5e708262854097a948dfa60d20cb4a9
+SHA1: a486ef90f05990d267029b6d283c19910f7939b5
+SHA256: 521fce0287d2642e3abac955f3059046cb1aa3d0923100c479103f6f35bfdbda
 
 Package: fresh-editor
 Architecture: aarch64
@@ -386,6 +414,20 @@ Size: 16562560
 MD5sum: 183de0749c829ad03901bab747626361
 SHA1: 168d0599a2a0ae21e18351681c1035ada172c43c
 SHA256: 7f80994132f30e3eff053d313376a7ca2b10b9789ab63ace3f84a5de9843f441
+
+Package: turbopack
+Architecture: aarch64
+Installed-Size: 90924
+Maintainer: @termux
+Version: 16.5.0-1
+Homepage: https://nextjs.org/
+Depends: ca-certificates
+Description: Rust-based incremental compilation engine and bundler for Next.js
+Filename: ./turbopack_16.5.0-1_aarch64.deb
+Size: 21270128
+MD5sum: df919a99f4733e470b4ada26e4f24772
+SHA1: 85833024bb97e849528b0cd322cc412ff6c54602
+SHA256: a55a14fdab593c8492638d02c73017cafa54d76566be2713c346ddda91f7771a
 
 Package: z3
 Architecture: aarch64

@@ -249,6 +249,20 @@ MD5sum: c12a64b509ef87ce50661ed44f2e310c
 SHA1: 50c3e9348eaf8fd007cd130ede94ba719dc14a9b
 SHA256: 0f02b2094d97c329cefde4c3dda75dfcea14f849735a19df7128b36fac732830
 
+Package: libnss
+Architecture: aarch64
+Installed-Size: 8656
+Maintainer: @termux
+Version: 3.135-1
+Homepage: https://firefox-source-docs.mozilla.org/security/nss/
+Depends: libnspr, libsqlite
+Description: Network Security Services (NSS)
+Filename: ./libnss_3.135-1_aarch64.deb
+Size: 1789780
+MD5sum: bb66f50eabd0b928a2a43029fafce372
+SHA1: fdddc803692f96d449b053c94d40a23652573781
+SHA256: 765ce73eae00fb7cae4c0189b3906383283cbf3b55a392a745d3bca34ffe8a85
+
 Package: libtd-static
 Architecture: aarch64
 Installed-Size: 135708
@@ -276,6 +290,20 @@ Size: 6687948
 MD5sum: 6ac0a1e07e873974d34eeae387b4c187
 SHA1: 29d63f60ac4573936c882466dac3dfdb3035644f
 SHA256: a26a4d5279b75bb1a18bc98a14f04a8845215bac1c7152351d523223b14470c6
+
+Package: libvips
+Architecture: aarch64
+Installed-Size: 3012
+Maintainer: @termux
+Version: 8.19.0-1
+Homepage: https://libvips.github.io/libvips/
+Depends: cfitsio, cgif, fftw, fontconfig, glib, highway, imagemagick, imath, libc++, libcairo, libexif, libexpat, libheif, libimagequant, libjpeg-turbo, libjxl, libpng, librsvg, libtiff, libwebp, littlecms, openexr, openjpeg, pango, poppler, zlib
+Description: A fast image processing library with low memory needs
+Filename: ./libvips_8.19.0-1_aarch64.deb
+Size: 1019920
+MD5sum: 3b11ef8a333c4e959d8a77277ed76098
+SHA1: b23345a942d693938f9da4ea08f59f037a381e34
+SHA256: a8f78f79911cb400329bba005622622a37d4f3084a5fa0ebb9dba4519a7017d7
 
 Package: lux-cli
 Architecture: aarch64
@@ -345,6 +373,20 @@ Size: 7407492
 MD5sum: cdcba24aca75c41fa62488a7c1814a7b
 SHA1: 9a0c08f64eec3786c8d9fc64f2b561277af2cd5b
 SHA256: da57c75cb1436e406cb340ccfad5b3475efba544f2c26221e49b64085214f095
+
+Package: nss-utils
+Architecture: aarch64
+Installed-Size: 7616
+Maintainer: @termux
+Version: 3.135-1
+Homepage: https://firefox-source-docs.mozilla.org/security/nss/
+Depends: zlib, libnss (= 3.135-1)
+Description: Tools for NSS
+Filename: ./nss-utils_3.135-1_aarch64.deb
+Size: 1306244
+MD5sum: cba5c1318a98f67490b6eba46e4e2849
+SHA1: cd41af1b9f76ec88956a22b17dce6e39e23c1f1e
+SHA256: 5ed104e6ee52d95e03c130aa97aa061d7cec1addb930c9231eed3eab4ed81c70
 
 Package: ollama-backend-vulkan
 Architecture: aarch64

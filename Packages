@@ -421,6 +421,48 @@ MD5sum: cdcba24aca75c41fa62488a7c1814a7b
 SHA1: 9a0c08f64eec3786c8d9fc64f2b561277af2cd5b
 SHA256: da57c75cb1436e406cb340ccfad5b3475efba544f2c26221e49b64085214f095
 
+Package: notcurses-data
+Architecture: all
+Installed-Size: 6500
+Maintainer: @termux
+Version: 3.0.18-1
+Homepage: https://notcurses.com/
+Depends: notcurses (= 3.0.18-1)
+Description: Platform-independent data for notcurses
+Filename: ./notcurses-data_3.0.18-1_all.deb
+Size: 5903504
+MD5sum: 67dfe59184b3aaf979c5e01ea1b19680
+SHA1: 923a3e83dcbe261e14eb1c6f94589c1de8585d13
+SHA256: 1a53b7e13271bbf5edf7148d7ad33a11e242e36e31a8ad1e508140f136ddbdbd
+
+Package: notcurses-tools
+Architecture: aarch64
+Installed-Size: 1252
+Maintainer: @termux
+Version: 3.0.18-1
+Homepage: https://notcurses.com/
+Depends: notcurses-data, notcurses (= 3.0.18-1)
+Description: Tools and demos for notcurses
+Filename: ./notcurses-tools_3.0.18-1_aarch64.deb
+Size: 416652
+MD5sum: 62199a862380e25abee693fd8a3c9aaf
+SHA1: 43324893452629783bc9c8881315bbea55530adb
+SHA256: 465c39a4115f0046db55dc9ecf1ed33f0761dafbd662263516d3e43428b8a857
+
+Package: notcurses
+Architecture: aarch64
+Installed-Size: 1444
+Maintainer: @termux
+Version: 3.0.18-1
+Homepage: https://notcurses.com/
+Depends: ffmpeg, libandroid-spawn, libc++, libunistring, ncurses, zlib
+Description: blingful TUIs and character graphics
+Filename: ./notcurses_3.0.18-1_aarch64.deb
+Size: 318580
+MD5sum: 5f2b8a19f70109a15f11148a5de1fadc
+SHA1: 506b84209a7f70a23314fe017e78cbe58f299fd5
+SHA256: 692cb5f17c1c0d364624b7d0c631051cfe8fd4df4515061e4ac46086d8112533
+
 Package: nss-utils
 Architecture: aarch64
 Installed-Size: 7616

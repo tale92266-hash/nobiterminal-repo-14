@@ -192,6 +192,36 @@ MD5sum: db15029aa97a69b6b8ddc006727d9951
 SHA1: 50fab189ec33d0e150cbf2e16268ff7b2cdd8153
 SHA256: 2677ff0eeecb977f67d60c0b3478f324c61e5c80280222aed111496310b446cd
 
+Package: imagemagick-static
+Architecture: aarch64
+Installed-Size: 10088
+Maintainer: @termux
+Version: 7.1.2.37-1
+Homepage: https://www.imagemagick.org/
+Depends: imagemagick (= 7.1.2.37-1)
+Description: Static libraries for imagemagick
+Filename: ./imagemagick-static_7.1.2.37-1_aarch64.deb
+Size: 2010564
+MD5sum: 912c5904ce33a4e36ec50d41c8145346
+SHA1: a53f4d57cbe550509de646ee0e70e68096426ef1
+SHA256: fd53ed593d1026dd775aad2e13620e3b7111de12777f329cb01aee5b52b5b699
+
+Package: imagemagick
+Architecture: aarch64
+Installed-Size: 17832
+Maintainer: @termux
+Version: 7.1.2.37-1
+Homepage: https://www.imagemagick.org/
+Breaks: imagemagick-dev, imagemagick-x
+Depends: djvulibre, fftw, fontconfig, freetype, gdk-pixbuf, ghostscript, glib, graphviz, harfbuzz, imath, jbig2dec, libandroid-support, libbz2, libc++, libcairo, libheif, libjpeg-turbo, libjxl, liblqr, libltdl, liblzma, libpng, libraqm, libraw, librsvg, libtiff, libwebp, libx11, libxext, libxml2, libzip, littlecms, openexr, openjpeg, pango, zlib
+Replaces: imagemagick-dev, imagemagick-x
+Description: Suite to create, edit, compose, or convert images in a variety of formats
+Filename: ./imagemagick_7.1.2.37-1_aarch64.deb
+Size: 7763340
+MD5sum: 06780234b38b0718afe4631e8ef70213
+SHA1: cc09557718e7c70bb3e9d67bddc5feda1f467286
+SHA256: fc2ed00bd2e0fe3e26531d913ac10d762744d4bcb0d343ec07d1045d5ceacf41
+
 Package: jfrog-cli
 Architecture: aarch64
 Installed-Size: 66724

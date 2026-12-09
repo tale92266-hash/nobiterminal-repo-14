@@ -53,6 +53,32 @@ MD5sum: fd1596af4ea0432067061801777cf656
 SHA1: d17c0d833dccf430e5223ed008ab7b84c7f93d4e
 SHA256: 21cd0fe2d77e352db7907f622347c298e5f57e4d49bdb9f99827f890689f1b48
 
+Package: fresh-editor
+Architecture: aarch64
+Installed-Size: 50732
+Maintainer: @termux
+Version: 0.5.10-1
+Homepage: https://getfresh.dev/
+Description: Text editor for your terminal: easy, powerful and fast
+Filename: ./fresh-editor_0.5.10-1_aarch64.deb
+Size: 12732564
+MD5sum: 449003c36e441d46a0550e8e31c83293
+SHA1: 1656c522c66f37e22596d9163c90238c7e252f7a
+SHA256: 2937880395b9735d484ace3db59e62a40503b1527a09e239c79cab40596b79ba
+
+Package: harper
+Architecture: aarch64
+Installed-Size: 63168
+Maintainer: @termux
+Version: 3.4.0-1
+Homepage: https://writewithharper.com/
+Description: Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
+Filename: ./harper_3.4.0-1_aarch64.deb
+Size: 12487944
+MD5sum: 330f40031c6cd403630be719e1d297b7
+SHA1: 4c407df656856e714feec8eeb26f834045d3b421
+SHA256: 3efab0772528d9f6eb08c23a19e427e613318ed519426aa491a5e5f253cbb6bf
+
 Package: hk
 Architecture: aarch64
 Installed-Size: 27228
@@ -153,6 +179,19 @@ Size: 8232048
 MD5sum: 6ffe8cf6e1dbec13a8de14f0d66a2608
 SHA1: ae1c3842c2dfe68b4180d78b97ec126fc2eb7591
 SHA256: 5cbb6dd48980a81f8f2a1cdb7a583785dbffa539be067d356e9e036aa116e8c5
+
+Package: mediamtx
+Architecture: aarch64
+Installed-Size: 53588
+Maintainer: @termux
+Version: 1.22.1-1
+Homepage: https://github.com/bluenviron/mediamtx
+Description: Ready-to-use SRT / WebRTC / RTSP / RTMP / LL-HLS media server and media proxy
+Filename: ./mediamtx_1.22.1-1_aarch64.deb
+Size: 12376676
+MD5sum: 3ba42d2ffee4bcdd3f734347fb140486
+SHA1: 6b11c2251f36d276c08cf85fdf2e273befca34b8
+SHA256: 56244fb024aae7d36e336ff3c61634431702d8aae4325e5c4e7e4d690f397b36
 
 Package: miniflux
 Architecture: aarch64

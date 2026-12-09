@@ -95,6 +95,19 @@ MD5sum: f5e708262854097a948dfa60d20cb4a9
 SHA1: a486ef90f05990d267029b6d283c19910f7939b5
 SHA256: 521fce0287d2642e3abac955f3059046cb1aa3d0923100c479103f6f35bfdbda
 
+Package: fastfetch
+Architecture: aarch64
+Installed-Size: 3700
+Maintainer: @termux
+Version: 2.72.0-2
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Description: A maintained, feature-rich and performance oriented, neofetch like system information tool
+Filename: ./fastfetch_2.72.0-2_aarch64.deb
+Size: 655056
+MD5sum: 9535e95385f05cf84f7358b3162e11c6
+SHA1: d7cc20a05acfe1e8e06b9f3bf68cde4797bea712
+SHA256: 74b8bd9dbd2c701f31d7c8d18244b0fb0fbe13d03fd58334f2567cde843b66bb
+
 Package: fresh-editor
 Architecture: aarch64
 Installed-Size: 50732
@@ -107,6 +120,36 @@ Size: 12732564
 MD5sum: 449003c36e441d46a0550e8e31c83293
 SHA1: 1656c522c66f37e22596d9163c90238c7e252f7a
 SHA256: 2937880395b9735d484ace3db59e62a40503b1527a09e239c79cab40596b79ba
+
+Package: graphviz-static
+Architecture: aarch64
+Installed-Size: 4176
+Maintainer: @termux
+Version: 16.1.3-1
+Homepage: https://www.graphviz.org/
+Depends: graphviz (= 16.1.3-1)
+Description: Static libraries for graphviz
+Filename: ./graphviz-static_16.1.3-1_aarch64.deb
+Size: 762288
+MD5sum: 90e2c662415231a5a1efbb9fa3875960
+SHA1: a34c612205465493a5138ef1c16395cff29c8c93
+SHA256: cface424ad4f16484185dd239cda4fbfe9fd6782e939877d5a097380cc73d1c8
+
+Package: graphviz
+Architecture: aarch64
+Installed-Size: 10688
+Maintainer: @termux
+Version: 16.1.3-1
+Homepage: https://www.graphviz.org/
+Breaks: graphviz-dev
+Depends: fontconfig, freetype, gdk-pixbuf, glib, harfbuzz, libandroid-glob, libc++, libcairo, libexpat, libgd, libgts, libltdl, librsvg, libwebp, pango, zlib
+Replaces: graphviz-dev
+Description: Rich set of graph drawing tools
+Filename: ./graphviz_16.1.3-1_aarch64.deb
+Size: 3036248
+MD5sum: 1d2394fda7a69eb6eeb5df0ffb10e6d0
+SHA1: 4289b157a8b2adfcd6634662e09fa1bff5965ec1
+SHA256: 271867f4e84f3f60cde4088e2c21d330ebf477c556819812f9c56478c02eb51d
 
 Package: harper
 Architecture: aarch64
@@ -347,6 +390,22 @@ MD5sum: 0b198b3b6bb2ba41a8a3f111046322d8
 SHA1: 22f1cdd1a921732b8437a3d0c45a235f60b2f7c1
 SHA256: a5d66b9f9294e0526d8f6fad903f11bc4eec317eb434dbf19e6638dba9b0d6ac
 
+Package: pango
+Architecture: aarch64
+Installed-Size: 2568
+Maintainer: @termux
+Version: 1.59.0-1
+Homepage: https://www.gtk.org/docs/architecture/pango
+Breaks: pango-dev
+Depends: fontconfig, freetype, fribidi, glib, harfbuzz, libcairo, libx11, libxft, libxrender
+Replaces: pango-dev
+Description: Library for laying out and rendering text
+Filename: ./pango_1.59.0-1_aarch64.deb
+Size: 371592
+MD5sum: 93936ba9a5ddd1e130137430a8cfdbfd
+SHA1: 93da5f3a60672ca5daefc0ffcd66e30e4cda3c53
+SHA256: 48d1347c1b3a54f3dba44c2b75b067871a46779558b03e378d10032d73d28171
+
 Package: python-tkinter
 Architecture: aarch64
 Installed-Size: 2704
@@ -401,6 +460,20 @@ Size: 17471548
 MD5sum: 2a48d01dca16d2351d2ba004a9c581b4
 SHA1: 67997d6feb2a05ad21321805673b40dc17adeb59
 SHA256: 3b79ba6b35fbb01ae9331b9dbc6c82c9f9ef57f5c6da1117f1a415751ffadf68
+
+Package: spirv-llvm-translator
+Architecture: aarch64
+Installed-Size: 17888
+Maintainer: @termux
+Version: 21.1.14-1
+Homepage: https://github.com/KhronosGroup/SPIRV-LLVM-Translator
+Depends: libc++, libllvm (<< 22)
+Description: SPIR-V LLVM Translator
+Filename: ./spirv-llvm-translator_21.1.14-1_aarch64.deb
+Size: 1555184
+MD5sum: f31b54f5e09fd3ab5ff93dfa446e7280
+SHA1: 50a600e0c1cc6b5b4e960b5cb8141f649ae81e27
+SHA256: 0b73b409fc56a9c2a13fcb9d0e76ad941cda3a276702c04777ce680fdadb806e
 
 Package: tk
 Architecture: aarch64

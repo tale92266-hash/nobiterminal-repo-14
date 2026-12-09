@@ -1,0 +1,94 @@
+Package: cloudflared
+Architecture: aarch64
+Installed-Size: 28696
+Maintainer: @termux
+Version: 2026.12.0-1
+Homepage: https://github.com/cloudflare/cloudflared
+Description: A tunneling daemon that proxies traffic from the Cloudflare network to your origins
+Filename: ./cloudflared_2026.12.0-1_aarch64.deb
+Size: 6762712
+MD5sum: da80596fba51a19cda4cbfcb6f78ae15
+SHA1: 5ad86ae479e4bbeee1a819579da051f28a65be04
+SHA256: c4b73dc65014dc4f8aa4ed2bb4ce0b904c77539ffd4b52adb3d61b9ac6b5efd1
+
+Package: crawl
+Architecture: aarch64
+Installed-Size: 27164
+Maintainer: @termux
+Version: 0.35.0-1
+Homepage: https://crawl.develz.org/
+Depends: libc++, lua51, libsqlite, ncurses, zlib
+Description: Roguelike adventure through dungeons filled with dangerous monsters
+Filename: ./crawl_0.35.0-1_aarch64.deb
+Size: 6870620
+MD5sum: bde119c2901b17e51652edb47f280b56
+SHA1: 1ed1950967ca5e847f506b7073fc656f69f7b345
+SHA256: e47f83a09778007e7ebe2c5911f637ee1511851ca33bd2781e4785c31af5e358
+
+Package: jujutsu
+Architecture: aarch64
+Installed-Size: 25228
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 0.48.0-1
+Homepage: https://jj-vcs.github.io/jj/
+Suggests: openssl
+Description: A Git-compatible VCS that is both simple and powerful
+Filename: ./jujutsu_0.48.0-1_aarch64.deb
+Size: 6600008
+MD5sum: 5d030db7e275ce64251273a411a13868
+SHA1: 522bc9bac5e0ba3cec4c16b069ea6ecd4d684fc0
+SHA256: ec4a3f22ed72222e006da33ad86639bf0d88aa33ef7bd5ba20c77e4827532f91
+
+Package: libtd-static
+Architecture: aarch64
+Installed-Size: 135708
+Maintainer: @termux
+Version: 1.8.71-1
+Homepage: https://core.telegram.org/tdlib/
+Depends: libtd (= 1.8.71-1)
+Description: Static libraries for libtd
+Filename: ./libtd-static_1.8.71-1_aarch64.deb
+Size: 12422176
+MD5sum: 2af1742ff05e175b70de76f38cb98fb8
+SHA1: a0934a104a706a1b2dc0107a77ad74b67b7c203b
+SHA256: fbcfcbb88dc3d84f7d0c7906162afeb0bbc359ed2622074865421ddca5b4f96f
+
+Package: libtd
+Architecture: aarch64
+Installed-Size: 36476
+Maintainer: @termux
+Version: 1.8.71-1
+Homepage: https://core.telegram.org/tdlib/
+Depends: libc++, readline, openssl (>= 1.1.1), zlib
+Description: Library for building Telegram clients
+Filename: ./libtd_1.8.71-1_aarch64.deb
+Size: 6687948
+MD5sum: 6ac0a1e07e873974d34eeae387b4c187
+SHA1: 29d63f60ac4573936c882466dac3dfdb3035644f
+SHA256: a26a4d5279b75bb1a18bc98a14f04a8845215bac1c7152351d523223b14470c6
+
+Package: miniflux
+Architecture: aarch64
+Installed-Size: 24240
+Maintainer: @termux
+Version: 2.3.6-1
+Homepage: https://miniflux.app/
+Description: A minimalist and opinionated feed reader
+Filename: ./miniflux_2.3.6-1_aarch64.deb
+Size: 6560856
+MD5sum: 24219b85286a98dfb86f60c7b667a6c7
+SHA1: 73e17287d008f084a6989773e6446599570a9b72
+SHA256: ebe4002cd9f572d81a8a27c07f23d938e5fb9fc12a28866af211e5b969ff68d9
+
+Package: railway-cli
+Architecture: aarch64
+Installed-Size: 16944
+Maintainer: @termux
+Version: 5.79.0-1
+Homepage: https://railway.com/
+Description: This is the command line interface for Railway
+Filename: ./railway-cli_5.79.0-1_aarch64.deb
+Size: 6731944
+MD5sum: cc9c4684e2a3e635aa71be39a7127568
+SHA1: f518675215115dea620a0f274e3bc1104cbb3131
+SHA256: b135fe805ededd1cf9a5a971d46eaa9deeb614d11b336b6257d739b069ad038a

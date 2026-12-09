@@ -121,6 +121,19 @@ MD5sum: db15029aa97a69b6b8ddc006727d9951
 SHA1: 50fab189ec33d0e150cbf2e16268ff7b2cdd8153
 SHA256: 2677ff0eeecb977f67d60c0b3478f324c61e5c80280222aed111496310b446cd
 
+Package: jfrog-cli
+Architecture: aarch64
+Installed-Size: 66724
+Maintainer: @termux
+Version: 2.136.0-1
+Homepage: https://jfrog.com/getcli
+Description: A CLI for JFrog products
+Filename: ./jfrog-cli_2.136.0-1_aarch64.deb
+Size: 19864072
+MD5sum: 274ba9b549c1dfe1836ac99715489265
+SHA1: bb10d0ce6435e51f06341ee32e5bbb899651c10b
+SHA256: 67df26a037f2794c06a4f0b100763c130533f0be0239ce186e58ae014f6df4c7
+
 Package: jujutsu
 Architecture: aarch64
 Installed-Size: 25228
@@ -278,6 +291,20 @@ MD5sum: c9579135ee8d2fb6ff24850e2659264c
 SHA1: a497893b66beebe2e692fe40396373eb76c1a152
 SHA256: 7ed4dc350aea803fc96567c4985e99d9a76dbbca2570e4cb8fcfa9a2bb2f83a5
 
+Package: opentofu
+Architecture: aarch64
+Installed-Size: 113428
+Maintainer: @termux
+Version: 1.13.11-1
+Homepage: https://opentofu.org/
+Suggests: git
+Description: Open source infrastructure as code tool
+Filename: ./opentofu_1.13.11-1_aarch64.deb
+Size: 20948992
+MD5sum: 0b198b3b6bb2ba41a8a3f111046322d8
+SHA1: 22f1cdd1a921732b8437a3d0c45a235f60b2f7c1
+SHA256: a5d66b9f9294e0526d8f6fad903f11bc4eec317eb434dbf19e6638dba9b0d6ac
+
 Package: python-tkinter
 Architecture: aarch64
 Installed-Size: 2704
@@ -306,6 +333,19 @@ Size: 6731944
 MD5sum: cc9c4684e2a3e635aa71be39a7127568
 SHA1: f518675215115dea620a0f274e3bc1104cbb3131
 SHA256: b135fe805ededd1cf9a5a971d46eaa9deeb614d11b336b6257d739b069ad038a
+
+Package: seanime
+Architecture: aarch64
+Installed-Size: 82556
+Maintainer: @termux
+Version: 3.10.5-1
+Homepage: https://github.com/5rahim/seanime
+Description: Self-hosted anime and manga server for sea rovers.
+Filename: ./seanime_3.10.5-1_aarch64.deb
+Size: 19915276
+MD5sum: 5c6b310981c1d27cbdc106bcfa5713b6
+SHA1: 8286aa228f531521fa02b2256580549da4db211b
+SHA256: 05e716b11963ff6919f671f15f851ba101d3fd7e230aabeca0d79071d81ea9a3
 
 Package: sftpgo
 Architecture: aarch64

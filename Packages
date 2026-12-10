@@ -164,6 +164,20 @@ MD5sum: 31fa6ee669fafaf513eb635ad4bd8466
 SHA1: 2bd275889c7b3e703e5b608f15b686537313d2c4
 SHA256: 4923fc5576e9a34190604a492b023ecaa27bc833949f4bea1206588338727d9b
 
+Package: ccache
+Architecture: aarch64
+Installed-Size: 2292
+Maintainer: @termux
+Version: 4.14.4-1
+Homepage: https://ccache.samba.org
+Depends: fmt, libandroid-spawn, libc++, libhiredis, xxhash, zlib, zstd
+Description: Compiler cache for fast recompilation of C/C++ code
+Filename: ./ccache_4.14.4-1_aarch64.deb
+Size: 571576
+MD5sum: 42792be7c159e5c122098fc9cfc030e3
+SHA1: a981e99d21423e8efc717fef9bf42c28a5f9505c
+SHA256: 8803d96baa3b8c0713d50a2d71a88d9e14df32fc78f92d3aa25e8df45bda201b
+
 Package: cloudflared
 Architecture: aarch64
 Installed-Size: 28696

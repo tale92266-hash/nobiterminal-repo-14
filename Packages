@@ -828,6 +828,22 @@ MD5sum: bb66f50eabd0b928a2a43029fafce372
 SHA1: fdddc803692f96d449b053c94d40a23652573781
 SHA256: 765ce73eae00fb7cae4c0189b3906383283cbf3b55a392a745d3bca34ffe8a85
 
+Package: libpcsclite
+Architecture: aarch64
+Installed-Size: 356
+Maintainer: @termux
+Version: 2.5.5-2
+Homepage: https://pcsclite.apdu.fr/
+Breaks: libpcsclite-dev
+Depends: python
+Replaces: libpcsclite-dev
+Description: Middleware to access a smart card using SCard API (PC/SC).
+Filename: ./libpcsclite_2.5.5-2_aarch64.deb
+Size: 59344
+MD5sum: bb201377fa48831caf8d9ce848e380d9
+SHA1: 559135de48b04b7dde98a6c27d62e3cf21a93c6b
+SHA256: 6ba6753665cde9d5e2117f5a6ae456eafdefe8a8ef6e8eeab81ff8428ebd5d83
+
 Package: librevenge-static
 Architecture: aarch64
 Installed-Size: 2168
@@ -1156,6 +1172,20 @@ Size: 371592
 MD5sum: 93936ba9a5ddd1e130137430a8cfdbfd
 SHA1: 93da5f3a60672ca5daefc0ffcd66e30e4cda3c53
 SHA256: 48d1347c1b3a54f3dba44c2b75b067871a46779558b03e378d10032d73d28171
+
+Package: pcscd
+Architecture: aarch64
+Installed-Size: 160
+Maintainer: @termux
+Version: 2.5.5-2
+Homepage: https://pcsclite.apdu.fr/
+Depends: libusb, libpcsclite (= 2.5.5-2)
+Description: Middleware to access a smart card using SCard API (PC/SC). (daemon side)
+Filename: ./pcscd_2.5.5-2_aarch64.deb
+Size: 44252
+MD5sum: b7862daf623712eb9bf5b523cd1d1b46
+SHA1: 87f05d29f9d35f280c1976a47b5b420112abf54e
+SHA256: 5f225a188965db5deea611f00f89be5902c1d2916b0f4bc1a92a7f06a5c3e37b
 
 Package: powershell
 Architecture: aarch64

@@ -1979,6 +1979,20 @@ MD5sum: cb158586eb46f68b3b55c68689060be0
 SHA1: 6366e3dfeef3c5f537062cbd45fc1eb9a8fe5f51
 SHA256: 43b851e646b6d86aa600d5e52cf85f2c18dfb994b9a5c4912663a918d9251079
 
+Package: vulkan-tools
+Architecture: aarch64
+Installed-Size: 2296
+Maintainer: @termux
+Version: 1.4.370-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Tools
+Depends: libc++, libwayland, libx11, libxcb, vulkan-loader
+Description: Vulkan Tools and Utilities
+Filename: ./vulkan-tools_1.4.370-1_aarch64.deb
+Size: 415392
+MD5sum: 0fb105f4a08b6f27c0a397c5cb7d0507
+SHA1: fc0e1b503bf7ac51b353d00c6d552e35f8c9ff13
+SHA256: 938c1387aeefcebd30160b16a26fbe05aac950bf72aeeff411614d5a4f98d738
+
 Package: z3
 Architecture: aarch64
 Installed-Size: 56080

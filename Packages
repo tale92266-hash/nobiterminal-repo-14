@@ -787,6 +787,34 @@ MD5sum: bb66f50eabd0b928a2a43029fafce372
 SHA1: fdddc803692f96d449b053c94d40a23652573781
 SHA256: 765ce73eae00fb7cae4c0189b3906383283cbf3b55a392a745d3bca34ffe8a85
 
+Package: librevenge-static
+Architecture: aarch64
+Installed-Size: 2168
+Maintainer: @termux
+Version: 0.0.7-1
+Homepage: https://sf.net/p/libwpd/librevenge/
+Depends: librevenge (= 0.0.7-1)
+Description: Static libraries for librevenge
+Filename: ./librevenge-static_0.0.7-1_aarch64.deb
+Size: 240152
+MD5sum: 07498216ae8778d514dcf2fcc17251e3
+SHA1: 608050edca6bdae724a4f01f7101ae05dc03c379
+SHA256: 8ca9d34c1ce741c98595babd6a6080435a25ff09ae833c17f8373b9d39609bcb
+
+Package: librevenge
+Architecture: aarch64
+Installed-Size: 976
+Maintainer: @termux
+Version: 0.0.7-1
+Homepage: https://sf.net/p/libwpd/librevenge/
+Depends: boost, zlib
+Description: library for REVerses ENGineered formats filters
+Filename: ./librevenge_0.0.7-1_aarch64.deb
+Size: 171780
+MD5sum: 9913889aa8ecb4284406399cd1719a46
+SHA1: ec35aa1bbc80c6bf043257fe5c4445e763e2daa0
+SHA256: 9e5598ab0fb12df2ec9732200cb9c3da339318c33497cdc35f7304d98baea41a
+
 Package: libsimdutf
 Architecture: aarch64
 Installed-Size: 1220

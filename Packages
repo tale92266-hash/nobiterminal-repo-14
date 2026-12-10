@@ -515,6 +515,19 @@ MD5sum: fe645df8f7c1e22f65ca0d7a75249c21
 SHA1: b53e584ce661109c6989a3b4b6a22c4066ab7b38
 SHA256: f986bbdb95a9a7392a7834f37eb0e928fd6efc963f71c29610c59eace8983002
 
+Package: dua
+Architecture: aarch64
+Installed-Size: 4652
+Maintainer: @termux
+Version: 3.1.1-1
+Homepage: https://github.com/Byron/dua-cli
+Description: View disk space usage and delete unwanted data, fast
+Filename: ./dua_3.1.1-1_aarch64.deb
+Size: 1497616
+MD5sum: 8f9a096baa58282b66d10149aaf95d26
+SHA1: 49a65342fb473f68e295167ba2628376d955ef6b
+SHA256: c6b77595bb72d5a38eed31b5bd5a937f87fd1c1820cea7bb9a7c69f531dfd032
+
 Package: elinks
 Architecture: aarch64
 Installed-Size: 1392

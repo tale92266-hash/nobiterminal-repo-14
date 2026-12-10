@@ -983,6 +983,34 @@ MD5sum: fa61a693f2260cc0714724da6ca20642
 SHA1: 639eec7a80dd19fe154bdb5f190fb81d48c92631
 SHA256: 10e8135348d24396c2ceeee2f740516cfcb5901c1ba866e4242d3ed659f0d24f
 
+Package: libkokkos-static
+Architecture: aarch64
+Installed-Size: 36
+Maintainer: @termux
+Version: 5.3.1-1
+Homepage: https://github.com/kokkos
+Depends: libkokkos (= 5.3.1-1)
+Description: Static libraries for libkokkos
+Filename: ./libkokkos-static_5.3.1-1_aarch64.deb
+Size: 1412
+MD5sum: 66d7d21a0a5e3be2f34b7c8acb04549c
+SHA1: fbebd1b4bf33a54284694e257f5a1d73a8f1e629
+SHA256: 1538b7b0693fc52f37f98c9f9681c07815086088a4c5d962aa94aa5efde7eea9
+
+Package: libkokkos
+Architecture: aarch64
+Installed-Size: 7372
+Maintainer: @termux
+Version: 5.3.1-1
+Homepage: https://github.com/kokkos
+Depends: libandroid-execinfo, libc++
+Description: Implements a programming model in C++ for writing performance portable applications
+Filename: ./libkokkos_5.3.1-1_aarch64.deb
+Size: 618316
+MD5sum: 7c0de737b9aabe3bdde7fd62662b2470
+SHA1: f345ab37f8d6efdccf117f0d4374d71c55f39c79
+SHA256: 4400a773407f354c06fd321e1198b0060264907dab321304bb3fb32e8fb51d92
+
 Package: libksba-static
 Architecture: aarch64
 Installed-Size: 468

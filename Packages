@@ -11,6 +11,19 @@ MD5sum: 9368c39b2cb8a3c1bcd0ee032c7126eb
 SHA1: a81875469de161316e323806f80248a9896cae06
 SHA256: 703332e4dae8df57f11563972147c0b23031397c50105c8d7290a2098cb28cf2
 
+Package: air
+Architecture: aarch64
+Installed-Size: 8356
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.67.5-1
+Homepage: https://github.com/air-verse/air
+Description: Live reload for Go apps - rebuilds and restarts your binary on file change
+Filename: ./air_1.67.5-1_aarch64.deb
+Size: 2456736
+MD5sum: f61fd5cce5bd56efbd81331e6f5d0bec
+SHA1: b3eea54148826d76bb7ccff72555bf97d581e0e0
+SHA256: c742b253fe83ad6e4e94004b44219e38b4a9932a3d62785a8b202a439a7d5c4a
+
 Package: aspnetcore-runtime-10.0
 Architecture: aarch64
 Installed-Size: 26684

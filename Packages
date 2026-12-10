@@ -787,6 +787,33 @@ MD5sum: c12a64b509ef87ce50661ed44f2e310c
 SHA1: 50c3e9348eaf8fd007cd130ede94ba719dc14a9b
 SHA256: 0f02b2094d97c329cefde4c3dda75dfcea14f849735a19df7128b36fac732830
 
+Package: liblmdb-static
+Architecture: aarch64
+Installed-Size: 592
+Maintainer: @termux
+Version: 1.0.4-1
+Homepage: https://symas.com/lmdb/
+Depends: liblmdb (= 1.0.4-1)
+Description: Static libraries for liblmdb
+Filename: ./liblmdb-static_1.0.4-1_aarch64.deb
+Size: 134820
+MD5sum: bcc02b3f704ae30ca64bd57ed001ea78
+SHA1: 0b07fd4a6e93686726d62fdbd6c100ca91a5de84
+SHA256: d68345b8219220b6287eb8077491d307283122b4e08a88f3a8d3c855457159c4
+
+Package: liblmdb
+Architecture: aarch64
+Installed-Size: 752
+Maintainer: @termux
+Version: 1.0.4-1
+Homepage: https://symas.com/lmdb/
+Description: LMDB implements a simplified variant of the BerkeleyDB (BDB) API
+Filename: ./liblmdb_1.0.4-1_aarch64.deb
+Size: 98176
+MD5sum: 5ee85936034e1a13d1bce44f509284eb
+SHA1: e142944d1d75b5dd9ae333e3a9271217fb5f6c56
+SHA256: ae0ef380a092ab773aead139b578eccda03ead24fc2b895079a0a8407f162107
+
 Package: libnss
 Architecture: aarch64
 Installed-Size: 8656

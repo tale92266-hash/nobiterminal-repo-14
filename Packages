@@ -1835,6 +1835,22 @@ MD5sum: 097562431fdf8a2c632fe943ddc9babf
 SHA1: 0c3cf34eaf53e32bf7d5309a3ceb8f68f2ef2cea
 SHA256: a83d5f0735c163398d26778943107ff424251376624c419a8040e9e7e300c6be
 
+Package: python-yt-dlp
+Architecture: aarch64
+Installed-Size: 11944
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2026.12.06-1
+Homepage: https://github.com/yt-dlp/yt-dlp
+Depends: libc++, libexpat, openssl, python, python-brotli, python-pip, python-pycryptodomex
+Recommends: ffmpeg, yt-dlp-ejs
+Provides: yt-dlp
+Description: A youtube-dl fork with additional features and fixes
+Filename: ./python-yt-dlp_2026.12.06-1_aarch64.deb
+Size: 1747620
+MD5sum: d1988894bdc96d74ada6924af073f1c3
+SHA1: af9ee17533d916f727cc5f80e221e984849677bf
+SHA256: 0ffd7d6870f21d0915dae7592c4b376bdc7af922b0d5c9dedea1ca3973d647b7
+
 Package: qemu-common
 Architecture: aarch64
 Installed-Size: 349948

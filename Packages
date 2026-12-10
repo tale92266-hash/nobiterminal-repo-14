@@ -110,6 +110,20 @@ MD5sum: 115f8c5b76ac6d02dc56939cb1d3188a
 SHA1: 594f387bbe9a2ae190f38406ae155d452626fd39
 SHA256: 2f616a96e3d36bbb98233808041bff0db6eeafaa2d42752fd163a5843fe2a7b4
 
+Package: cargo-c
+Architecture: aarch64
+Installed-Size: 92876
+Maintainer: @termux
+Version: 0.10.28-1
+Homepage: https://github.com/lu-zero/cargo-c
+Depends: libcurl, libgit2, libssh2, openssl, zlib
+Description: Cargo C-ABI helpers
+Filename: ./cargo-c_0.10.28-1_aarch64.deb
+Size: 24619664
+MD5sum: 31fa6ee669fafaf513eb635ad4bd8466
+SHA1: 2bd275889c7b3e703e5b608f15b686537313d2c4
+SHA256: 4923fc5576e9a34190604a492b023ecaa27bc833949f4bea1206588338727d9b
+
 Package: cloudflared
 Architecture: aarch64
 Installed-Size: 28696

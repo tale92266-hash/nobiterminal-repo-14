@@ -2053,6 +2053,34 @@ MD5sum: cc9c4684e2a3e635aa71be39a7127568
 SHA1: f518675215115dea620a0f274e3bc1104cbb3131
 SHA256: b135fe805ededd1cf9a5a971d46eaa9deeb614d11b336b6257d739b069ad038a
 
+Package: recoll-python
+Architecture: aarch64
+Installed-Size: 244
+Maintainer: @termux
+Version: 1.46.2-1
+Homepage: https://www.recoll.org/
+Depends: python, recoll (= 1.46.2-1)
+Description: Python interface for Recoll
+Filename: ./recoll-python_1.46.2-1_aarch64.deb
+Size: 59336
+MD5sum: 9434710a908d97b835215ba307405882
+SHA1: dc07464191a81527b3f946a8fceb6504e4c661d2
+SHA256: d94f0d71bc08633b564c7ab404cf870348bcf607734b1d5cbe746ca916cca32c
+
+Package: recoll
+Architecture: aarch64
+Installed-Size: 5532
+Maintainer: @termux
+Version: 1.46.2-1
+Homepage: https://www.recoll.org/
+Depends: aspell, jsoncpp, libc++, libiconv, libmagic, libxapian, libxml2, libxslt, zlib
+Description: Full-text search for your desktop
+Filename: ./recoll_1.46.2-1_aarch64.deb
+Size: 1335604
+MD5sum: 6ed4ec05f2a589edba64d971e13be0c4
+SHA1: a7c06ea41ddd77feede5f3718590ee2845d84cd7
+SHA256: b05e4f9c1abef52947f6aa2065a9611a06c96b9bc08e9eb441d464b53bd6c942
+
 Package: rqbit
 Architecture: aarch64
 Installed-Size: 14584

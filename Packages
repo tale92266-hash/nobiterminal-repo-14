@@ -123,6 +123,20 @@ MD5sum: 115f8c5b76ac6d02dc56939cb1d3188a
 SHA1: 594f387bbe9a2ae190f38406ae155d452626fd39
 SHA256: 2f616a96e3d36bbb98233808041bff0db6eeafaa2d42752fd163a5843fe2a7b4
 
+Package: brogue
+Architecture: aarch64
+Installed-Size: 1424
+Maintainer: @termux
+Version: 1.16-1
+Homepage: https://sites.google.com/site/broguegame/
+Depends: ncurses
+Description: Roguelike dungeon crawling game (community edition)
+Filename: ./brogue_1.16-1_aarch64.deb
+Size: 251708
+MD5sum: 86fd9b461eac7b0165d963d1a0327759
+SHA1: 445a6cba8d4196c7b9a880be528efb8d1f732b5d
+SHA256: 4458fa862ab0e6ebee4376e8b6971cb3ed7e2df58a4c675d3783fec8d3707fcd
+
 Package: cargo-c
 Architecture: aarch64
 Installed-Size: 92876

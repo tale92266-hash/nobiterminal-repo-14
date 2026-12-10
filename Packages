@@ -907,6 +907,33 @@ MD5sum: f31b54f5e09fd3ab5ff93dfa446e7280
 SHA1: 50a600e0c1cc6b5b4e960b5cb8141f649ae81e27
 SHA256: 0b73b409fc56a9c2a13fcb9d0e76ad941cda3a276702c04777ce680fdadb806e
 
+Package: tinygo-common
+Architecture: all
+Installed-Size: 1077044
+Maintainer: @termux
+Version: 0.45.0-1
+Homepage: https://tinygo.org
+Description: TinyGo common files
+Filename: ./tinygo-common_0.45.0-1_all.deb
+Size: 25447620
+MD5sum: 9852bf7db57fc9fdd34c7e11712cf6cf
+SHA1: 2a8911684344c3152a14e612df117d10c12a034b
+SHA256: 87baa356ffb7209e3824f54a7a1b5629f233a727056a3a4b0720ac307db1af83
+
+Package: tinygo
+Architecture: aarch64
+Installed-Size: 106624
+Maintainer: @termux
+Version: 0.45.0-1
+Homepage: https://tinygo.org
+Depends: binaryen, golang, libc++, tinygo-common
+Description: Go compiler for microcontrollers, WASM, CLI tools
+Filename: ./tinygo_0.45.0-1_aarch64.deb
+Size: 24949396
+MD5sum: 8a9bc4edd5a38c63ab389cfec30a0682
+SHA1: be6d2035f2170d5e2be50200809790030fe7003f
+SHA256: f58d3eecf2c526ef700abd8db599ff7bd7d2b09fc6bfed050c9d627bf5dc1f87
+
 Package: tk
 Architecture: aarch64
 Installed-Size: 6964

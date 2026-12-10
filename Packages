@@ -685,6 +685,20 @@ MD5sum: cbf7fb4526690340daa1c19c1253e309
 SHA1: 746e7756782cad18322f939aa4e6843825baf76d
 SHA256: 1ecf817c0199ec6504f9084052eff0a5b20fad1e3d34304adc8cc554b1b454d3
 
+Package: goaccess
+Architecture: aarch64
+Installed-Size: 2576
+Maintainer: @termux
+Version: 1.13.1-1
+Homepage: https://goaccess.io
+Depends: ncurses, openssl
+Description: An open source real-time web log analyzer and interactive viewer
+Filename: ./goaccess_1.13.1-1_aarch64.deb
+Size: 584204
+MD5sum: 2ff3ac54feac06b07a3aa53be2a359ce
+SHA1: a8849409a0355b28c8d8fae34c8da07bf4166ddd
+SHA256: fabf8f1f0246f08e14aceb8162215a1647b6c3123864a8a22315e4ba7575d6af
+
 Package: graphviz-static
 Architecture: aarch64
 Installed-Size: 4176

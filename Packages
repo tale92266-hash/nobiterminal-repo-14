@@ -559,6 +559,20 @@ MD5sum: 2cb3318d0ee33d34d92633900c09a5f1
 SHA1: 3c3b04754da91ee9347080c848c2838a66cf03bd
 SHA256: f2ebc304a4c55ca789ee8e52a77b64434cdef40f8591e6473cf3036e9b46eadb
 
+Package: gnustep-make
+Architecture: aarch64
+Installed-Size: 1332
+Maintainer: @termux
+Version: 2.9.4-1
+Homepage: https://www.gnustep.org
+Depends: libobjc2
+Description: The GNUstep makefile package
+Filename: ./gnustep-make_2.9.4-1_aarch64.deb
+Size: 171660
+MD5sum: cbf7fb4526690340daa1c19c1253e309
+SHA1: 746e7756782cad18322f939aa4e6843825baf76d
+SHA256: 1ecf817c0199ec6504f9084052eff0a5b20fad1e3d34304adc8cc554b1b454d3
+
 Package: graphviz-static
 Architecture: aarch64
 Installed-Size: 4176

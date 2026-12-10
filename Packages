@@ -603,6 +603,35 @@ MD5sum: 1d2394fda7a69eb6eeb5df0ffb10e6d0
 SHA1: 4289b157a8b2adfcd6634662e09fa1bff5965ec1
 SHA256: 271867f4e84f3f60cde4088e2c21d330ebf477c556819812f9c56478c02eb51d
 
+Package: gsl-static
+Architecture: aarch64
+Installed-Size: 5316
+Maintainer: @termux
+Version: 2.9-1
+Homepage: https://www.gnu.org/software/gsl/
+Depends: gsl (= 2.9-1)
+Description: Static libraries for gsl
+Filename: ./gsl-static_2.9-1_aarch64.deb
+Size: 968916
+MD5sum: c49f13fe5bd61c8413e0a02898c842c6
+SHA1: c7d49ad3df7a9ce7e5e7ee6dcf192ea2fa98b719
+SHA256: deae227d4305a5906593f8a91decb200ac86e6b1024d25290b21554e12616da7
+
+Package: gsl
+Architecture: aarch64
+Installed-Size: 7104
+Maintainer: @termux
+Version: 2.9-1
+Homepage: https://www.gnu.org/software/gsl/
+Breaks: gsl-dev
+Replaces: gsl-dev
+Description: GNU Scientific Library (GSL) providing a wide range of mathematical routines
+Filename: ./gsl_2.9-1_aarch64.deb
+Size: 1325588
+MD5sum: 2a15476be9d47dae14b6aaea6d21b262
+SHA1: 6b046b5ce23a6f999ba0bc422acfd69dcfa1a133
+SHA256: 429c81d6f7aad18f5165ac6631d79465d8eae0948802c2262c0d0414db2d7860
+
 Package: harper
 Architecture: aarch64
 Installed-Size: 63168
@@ -673,6 +702,20 @@ Size: 7763340
 MD5sum: 06780234b38b0718afe4631e8ef70213
 SHA1: cc09557718e7c70bb3e9d67bddc5feda1f467286
 SHA256: fc2ed00bd2e0fe3e26531d913ac10d762744d4bcb0d343ec07d1045d5ceacf41
+
+Package: indi
+Architecture: aarch64
+Installed-Size: 1736
+Maintainer: 3ls-it <3ls-it@pm.me>
+Version: 2.2.6.1-1
+Homepage: https://www.indilib.org
+Depends: cfitsio, curl, fftw, gsl, iconv, libc++, libev, libjpeg-turbo, libnova, libnpth, libusb, libxisf, zlib
+Description: Astronomical instrumentation control
+Filename: ./indi_2.2.6.1-1_aarch64.deb
+Size: 215248
+MD5sum: f93254f32d92cd9ead57c897a2b118e0
+SHA1: 34270782bd6557e6a0a8e83bbb89389f927ccbdc
+SHA256: 37604b1728c5d61762a9add20ee4af19564e7544414633ff300c7aabf14b3f7e
 
 Package: jellyfin-ffmpeg
 Architecture: aarch64

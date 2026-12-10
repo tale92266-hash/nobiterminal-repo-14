@@ -738,6 +738,20 @@ MD5sum: 449003c36e441d46a0550e8e31c83293
 SHA1: 1656c522c66f37e22596d9163c90238c7e252f7a
 SHA256: 2937880395b9735d484ace3db59e62a40503b1527a09e239c79cab40596b79ba
 
+Package: fselect
+Architecture: aarch64
+Installed-Size: 5952
+Maintainer: @termux
+Version: 0.10.5-1
+Homepage: https://fselect.rocks/
+Depends: zlib
+Description: Find files with SQL-like queries
+Filename: ./fselect_0.10.5-1_aarch64.deb
+Size: 1918588
+MD5sum: 8b664401a422bbde6f67c2b6b7645424
+SHA1: 9615ae11006067118c61e863f721b999eaf1852b
+SHA256: 453b97f52e010c0dfbaf3eeb77cafe2582fa072567509493004a1e0c0e99db01
+
 Package: geth
 Architecture: aarch64
 Installed-Size: 67168

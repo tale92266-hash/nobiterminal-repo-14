@@ -1984,6 +1984,19 @@ MD5sum: fbf9bbdece1f494f5fec951094702f36
 SHA1: 4f972f5bd00b80985e67c5462d1a112616693a4b
 SHA256: b9d6f1b44bf26fbac8db1dfeef6977aaf6afc330406d757076752d33cec52e55
 
+Package: rage
+Architecture: aarch64
+Installed-Size: 6184
+Maintainer: @termux
+Version: 0.13.0-1
+Homepage: https://age-encryption.org/v1
+Description: A simple, secure and modern encryption tool
+Filename: ./rage_0.13.0-1_aarch64.deb
+Size: 1337808
+MD5sum: 8670d53554cdf10e713ca561ed7dd096
+SHA1: 5dc9a34b432170c1b81fc231cc80d066c9d1af2f
+SHA256: ee1753959ccde08d64c74d8c9b2b236b721f60719dd81cf320ae6e1fa06ac2c6
+
 Package: railway-cli
 Architecture: aarch64
 Installed-Size: 16944

@@ -884,6 +884,22 @@ MD5sum: 3f497686f2b1d907198d3775de7486f4
 SHA1: f9c3b4c023851a32b8ccab7bcc29df9efdc5839c
 SHA256: 2210f761460c48d6dedbde007d927e1aefa6993bc59f52ad63717e64d7ea7acf
 
+Package: libical
+Architecture: aarch64
+Installed-Size: 4836
+Maintainer: @termux
+Version: 4.0.9-1
+Homepage: https://libical.github.io/libical/
+Breaks: libical-dev
+Depends: libc++, libicu
+Replaces: libical-dev
+Description: Libical is an Open Source implementation of the iCalendar protocols and protocol data units
+Filename: ./libical_4.0.9-1_aarch64.deb
+Size: 409492
+MD5sum: fa61a693f2260cc0714724da6ca20642
+SHA1: 639eec7a80dd19fe154bdb5f190fb81d48c92631
+SHA256: 10e8135348d24396c2ceeee2f740516cfcb5901c1ba866e4242d3ed659f0d24f
+
 Package: libksba-static
 Architecture: aarch64
 Installed-Size: 468

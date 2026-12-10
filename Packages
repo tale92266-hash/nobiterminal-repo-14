@@ -829,6 +829,20 @@ MD5sum: 3b11ef8a333c4e959d8a77277ed76098
 SHA1: b23345a942d693938f9da4ea08f59f037a381e34
 SHA256: a8f78f79911cb400329bba005622622a37d4f3084a5fa0ebb9dba4519a7017d7
 
+Package: loksh
+Architecture: aarch64
+Installed-Size: 344
+Maintainer: @termux
+Version: 8.0-1
+Homepage: https://github.com/dimkr/loksh
+Depends: ncurses
+Description: A Linux port of OpenBSD's ksh
+Filename: ./loksh_8.0-1_aarch64.deb
+Size: 144648
+MD5sum: f63b8fc4e5ca2cdc8188950f6f05640d
+SHA1: 4f0792ebc8a4005fac1d74b9ace9d5ce599beb46
+SHA256: 103fcb3ef5f98c0e730882a64b241f022d841a8e545fc1432e2b21eadea32d1f
+
 Package: lux-cli
 Architecture: aarch64
 Installed-Size: 27316

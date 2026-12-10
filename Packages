@@ -787,6 +787,19 @@ MD5sum: bb66f50eabd0b928a2a43029fafce372
 SHA1: fdddc803692f96d449b053c94d40a23652573781
 SHA256: 765ce73eae00fb7cae4c0189b3906383283cbf3b55a392a745d3bca34ffe8a85
 
+Package: libsimdutf
+Architecture: aarch64
+Installed-Size: 1220
+Maintainer: @termux
+Version: 9.5.1-1
+Homepage: https://simdutf.github.io/simdutf/
+Description: Unicode validation and transcoding at billions of characters per second
+Filename: ./libsimdutf_9.5.1-1_aarch64.deb
+Size: 150296
+MD5sum: ff90d4ea267cc1f2e43246f64d69dad5
+SHA1: 562917cab48da4755e7c07599c28f874adc62f15
+SHA256: 0d4daa9594fbcc39a372dfe2822f35eca53d67b6faccda3538f448265209b8c1
+
 Package: libtd-static
 Architecture: aarch64
 Installed-Size: 135708

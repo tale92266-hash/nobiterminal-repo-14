@@ -95,6 +95,20 @@ MD5sum: f5e708262854097a948dfa60d20cb4a9
 SHA1: a486ef90f05990d267029b6d283c19910f7939b5
 SHA256: 521fce0287d2642e3abac955f3059046cb1aa3d0923100c479103f6f35bfdbda
 
+Package: dotnet-host
+Architecture: aarch64
+Installed-Size: 4
+Maintainer: @termux
+Version: 11.0-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host-11.0 | dotnet-host-10.0 | dotnet-host-9.0 | dotnet-host-8.0
+Description: A metapackage for .NET Host
+Filename: ./dotnet-host_11.0-1_aarch64.deb
+Size: 720
+MD5sum: 9f0a8517497a1d15d8240f7b26c8b005
+SHA1: 84a9f8ee4e6b2ebaf33e26904ae730194ab4bb82
+SHA256: dff08807ed8067227724464055f276cc2d7bea11d12f9946ecf60ec19dc58ad4
+
 Package: fastfetch
 Architecture: aarch64
 Installed-Size: 3700
@@ -252,6 +266,20 @@ Size: 7763340
 MD5sum: 06780234b38b0718afe4631e8ef70213
 SHA1: cc09557718e7c70bb3e9d67bddc5feda1f467286
 SHA256: fc2ed00bd2e0fe3e26531d913ac10d762744d4bcb0d343ec07d1045d5ceacf41
+
+Package: jellyfin-ffmpeg
+Architecture: aarch64
+Installed-Size: 24584
+Maintainer: @termux
+Version: 12.4-2
+Homepage: https://jellyfin.org
+Depends: libchromaprint, fontconfig, freetype, fribidi, harfbuzz, libandroid-glob, libass, libbluray, libbz2, libdav1d, libgmp, libiconv, liblzma, libmp3lame, libopenmpt, libopus, libsrt, libtheora, libvorbis, libvpx, libwebp, libx264, libx265, libxml2, libzimg, ocl-icd, openssl, svt-av1, zlib
+Description: FFmpeg for Jellyfin with custom extensions and enhancements
+Filename: ./jellyfin-ffmpeg_12.4-2_aarch64.deb
+Size: 8500564
+MD5sum: be20bc214034e7e668bdf38f0ffc2a67
+SHA1: d1c8bd1e104a0969356fc90536d8d306c0bd6f4e
+SHA256: 83da6e0c9e40a1baca1764a710e8fa15196c975b7954d34849f89da227c154ad
 
 Package: jfrog-cli
 Architecture: aarch64

@@ -191,6 +191,20 @@ MD5sum: da80596fba51a19cda4cbfcb6f78ae15
 SHA1: 5ad86ae479e4bbeee1a819579da051f28a65be04
 SHA256: c4b73dc65014dc4f8aa4ed2bb4ce0b904c77539ffd4b52adb3d61b9ac6b5efd1
 
+Package: clpeak
+Architecture: aarch64
+Installed-Size: 1780
+Maintainer: @termux
+Version: 3.1.1-1
+Homepage: https://github.com/krrishnarraj/clpeak
+Depends: libc++, ocl-icd
+Description: A tool which profiles OpenCL devices to find their peak capacities
+Filename: ./clpeak_3.1.1-1_aarch64.deb
+Size: 511972
+MD5sum: ff657cb52c7a440fe6b52da80aa2f68f
+SHA1: 9990d6fcc9160441030587d3f89369ebbce9c062
+SHA256: b157196030a4b7c38032f94695538c38138ff2902e51abfb1cc6a187140648c2
+
 Package: clvk
 Architecture: aarch64
 Installed-Size: 92080

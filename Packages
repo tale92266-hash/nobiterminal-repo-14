@@ -190,6 +190,20 @@ MD5sum: 86fd9b461eac7b0165d963d1a0327759
 SHA1: 445a6cba8d4196c7b9a880be528efb8d1f732b5d
 SHA256: 4458fa862ab0e6ebee4376e8b6971cb3ed7e2df58a4c675d3783fec8d3707fcd
 
+Package: capnproto
+Architecture: aarch64
+Installed-Size: 8692
+Maintainer: @termux
+Version: 1.6.1-1
+Homepage: https://capnproto.org/
+Depends: libc++
+Description: Data interchange format and capability-based RPC system
+Filename: ./capnproto_1.6.1-1_aarch64.deb
+Size: 1629224
+MD5sum: 580998f9d23cbcab9217cbc0b63371cd
+SHA1: e4b82450476c276ce7c827ae592102e4d805cad9
+SHA256: 100df2455338e0fcff23dbe2779896c0c9606e9b9f0e2ff2e98c2c9991d45c80
+
 Package: cargo-c
 Architecture: aarch64
 Installed-Size: 92876

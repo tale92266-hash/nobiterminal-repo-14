@@ -801,6 +801,19 @@ MD5sum: 274ba9b549c1dfe1836ac99715489265
 SHA1: bb10d0ce6435e51f06341ee32e5bbb899651c10b
 SHA256: 67df26a037f2794c06a4f0b100763c130533f0be0239ce186e58ae014f6df4c7
 
+Package: jql
+Architecture: aarch64
+Installed-Size: 1100
+Maintainer: @termux
+Version: 9.0.6-1
+Homepage: https://github.com/yamafaktory/jql
+Description: A JSON Query Language CLI tool
+Filename: ./jql_9.0.6-1_aarch64.deb
+Size: 401384
+MD5sum: 61c0ab7c0ccf852257530e0bdf244197
+SHA1: ed8495ada65cc60bdd30d31b2fa72e7d08ab3b8a
+SHA256: 4a426177b00323cb368e7b0e13c1d526d459e85ea7cd700090bf6debe185682b
+
 Package: jujutsu
 Architecture: aarch64
 Installed-Size: 25228

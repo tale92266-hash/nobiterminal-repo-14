@@ -1549,6 +1549,20 @@ MD5sum: cba5c1318a98f67490b6eba46e4e2849
 SHA1: cd41af1b9f76ec88956a22b17dce6e39e23c1f1e
 SHA256: 5ed104e6ee52d95e03c130aa97aa061d7cec1addb930c9231eed3eab4ed81c70
 
+Package: oci-cli
+Architecture: aarch64
+Installed-Size: 68968
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 3.98.0-1
+Homepage: https://github.com/oracle/oci-cli
+Depends: python, python-pip, python-cryptography, python-crc32c
+Description: Command line interface for Oracle Cloud Infrastructure
+Filename: ./oci-cli_3.98.0-1_aarch64.deb
+Size: 2119652
+MD5sum: 68b184005f0341e18bd99bdd1d3bc4eb
+SHA1: 86c0442d8eb7a42edb5e538b2468220685262fe4
+SHA256: 09dcd4ed75621c3bad6305285501a9a18c777294215bdf06edcb3d3cd26357a3
+
 Package: octomap
 Architecture: aarch64
 Installed-Size: 1420

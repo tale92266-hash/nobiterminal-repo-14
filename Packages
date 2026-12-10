@@ -1138,6 +1138,34 @@ MD5sum: 6ac0a1e07e873974d34eeae387b4c187
 SHA1: 29d63f60ac4573936c882466dac3dfdb3035644f
 SHA256: a26a4d5279b75bb1a18bc98a14f04a8845215bac1c7152351d523223b14470c6
 
+Package: libtpms-static
+Architecture: aarch64
+Installed-Size: 2088
+Maintainer: @termux
+Version: 0.10.3-1
+Homepage: https://github.com/stefanberger/libtpms
+Depends: libtpms (= 0.10.3-1)
+Description: Static libraries for libtpms
+Filename: ./libtpms-static_0.10.3-1_aarch64.deb
+Size: 378820
+MD5sum: a8bc1fa5ec8b0e19960c4d1d748be5d0
+SHA1: 77c454e7c7dd79921ba2a6fc1b78332fbf685001
+SHA256: f0d7e65f954f950db23084fa899665068bf069b59e1dcc6a8b0afd7de91a3919
+
+Package: libtpms
+Architecture: aarch64
+Installed-Size: 1308
+Maintainer: @termux
+Version: 0.10.3-1
+Homepage: https://github.com/stefanberger/libtpms
+Depends: openssl
+Description: Provides software emulation of a Trusted Platform Module (TPM 1.2 and TPM 2.0)
+Filename: ./libtpms_0.10.3-1_aarch64.deb
+Size: 366840
+MD5sum: df2de1c6194eec08d86e7b7494186c6e
+SHA1: aee4dbd642b0a8dc532ce73fbabd97377c8b1b44
+SHA256: 5d665684066024aaf0179a490d6eeefccce834b580be53eaca3930ad608c7a83
+
 Package: libvips
 Architecture: aarch64
 Installed-Size: 3012

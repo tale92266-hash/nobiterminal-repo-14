@@ -109,6 +109,19 @@ MD5sum: c4b4acd471d805db2390870a4395e414
 SHA1: 67d96157839eaa6fd7bb114733ab057c0851e440
 SHA256: 165699803fcc10c668b43cb932904af65ed4018e699eb5a89ffc99654ff984e5
 
+Package: b3sum
+Architecture: aarch64
+Installed-Size: 996
+Maintainer: @termux
+Version: 1.8.9-1
+Homepage: https://github.com/BLAKE3-team/BLAKE3/tree/master/b3sum
+Description: A command line utility for calculating BLAKE3 hashes, similar to Coreutils tools like b2sum or md5sum
+Filename: ./b3sum_1.8.9-1_aarch64.deb
+Size: 331380
+MD5sum: 0896cd0c54d81afa9916866d1013f00f
+SHA1: e2c41b98502776a2641541eabfce2da3bbc44c09
+SHA256: 5aae6d6c3d83582c6e8f3af0a63006ae7ed761131687a335404e5e58b611bc24
+
 Package: bash-completion
 Architecture: all
 Installed-Size: 2768

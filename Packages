@@ -2273,6 +2273,20 @@ MD5sum: 2a48d01dca16d2351d2ba004a9c581b4
 SHA1: 67997d6feb2a05ad21321805673b40dc17adeb59
 SHA256: 3b79ba6b35fbb01ae9331b9dbc6c82c9f9ef57f5c6da1117f1a415751ffadf68
 
+Package: shaderc
+Architecture: aarch64
+Installed-Size: 5768
+Maintainer: @termux
+Version: 2026.5-1
+Homepage: https://github.com/google/shaderc
+Depends: glslang, spirv-tools, libc++
+Description: Collection of tools, libraries, and tests for Vulkan shader compilation
+Filename: ./shaderc_2026.5-1_aarch64.deb
+Size: 1182836
+MD5sum: d6283618e5c272e70be912c1fbf12c48
+SHA1: 1153bef9c7226bc4f97ba6305c44bd0a06624ef9
+SHA256: a515dc23b6b8bed9bf5618f74c3a69da53ed6d4541db98b1501c72be38e2c38f
+
 Package: shfmt
 Architecture: aarch64
 Installed-Size: 3828

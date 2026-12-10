@@ -545,6 +545,36 @@ MD5sum: 3d2f34d0c99c95123035310d2e312187
 SHA1: 2ec0eddc6d286a13855b8928964df2b7b467021a
 SHA256: e289bf12d019e418004efc4b04173ab1f05d6850e8b7e6189465e2a12070288d
 
+Package: flex-static
+Architecture: aarch64
+Installed-Size: 36
+Maintainer: @termux
+Version: 2.7.18-1
+Homepage: https://github.com/westes/flex
+Depends: flex (= 2.7.18-1)
+Description: Static libraries for flex
+Filename: ./flex-static_2.7.18-1_aarch64.deb
+Size: 1900
+MD5sum: 7a7181d33c6c0078e1a61b04b0723d92
+SHA1: 90c7465aef11c9797cdaa2993c77293cf53129f7
+SHA256: f98cccc16b8d75fc3f61272433503b5cfb7d674b1551aa3a292fc7142ed3e11e
+
+Package: flex
+Architecture: aarch64
+Installed-Size: 1308
+Maintainer: @termux
+Version: 2.7.18-1
+Homepage: https://github.com/westes/flex
+Depends: m4
+Conflicts: flex-dev
+Replaces: flex-dev
+Description: Fast lexical analyser generator
+Filename: ./flex_2.7.18-1_aarch64.deb
+Size: 251644
+MD5sum: 475d719a4ca910dd55b34fa048a73211
+SHA1: 25dde6e87d5572c764fd0aef975e0be8464b88d2
+SHA256: 5736c1f9a0050412d0ca23ff59206920992d5b38c9ceb2185ff972ee52cf342d
+
 Package: fresh-editor
 Architecture: aarch64
 Installed-Size: 50732

@@ -828,6 +828,20 @@ MD5sum: 5d030db7e275ce64251273a411a13868
 SHA1: 522bc9bac5e0ba3cec4c16b069ea6ecd4d684fc0
 SHA256: ec4a3f22ed72222e006da33ad86639bf0d88aa33ef7bd5ba20c77e4827532f91
 
+Package: lgogdownloader
+Architecture: aarch64
+Installed-Size: 1396
+Maintainer: @termux
+Version: 3.21-1
+Homepage: https://sites.google.com/site/gogdownloader/
+Depends: boost, jsoncpp, libc++, libcurl, libhtmlcxx, libtinyxml2, rhash, tidy
+Description: Open source downloader to GOG.com for Linux users using the same API as the official GOGDownloader
+Filename: ./lgogdownloader_3.21-1_aarch64.deb
+Size: 401904
+MD5sum: 7a4deffc28aabf7d51a6cbe42191b4d9
+SHA1: b115521393c39359e2c1704119e3ea78d34e6ea7
+SHA256: c8754919fcab80874bdad9cc2ed5b69ac8b4e4a2f8927f0c31c3a549b19196ea
+
 Package: libblosc2
 Architecture: aarch64
 Installed-Size: 1116

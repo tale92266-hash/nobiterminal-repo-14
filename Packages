@@ -771,6 +771,20 @@ MD5sum: 5d030db7e275ce64251273a411a13868
 SHA1: 522bc9bac5e0ba3cec4c16b069ea6ecd4d684fc0
 SHA256: ec4a3f22ed72222e006da33ad86639bf0d88aa33ef7bd5ba20c77e4827532f91
 
+Package: libblosc2
+Architecture: aarch64
+Installed-Size: 1116
+Maintainer: @termux
+Version: 3.9.1-1
+Homepage: https://www.blosc.org
+Depends: liblz4, zlib, zstd
+Description: A blocking, shuffling and loss-less compression library
+Filename: ./libblosc2_3.9.1-1_aarch64.deb
+Size: 314420
+MD5sum: 6d9e712e2ca616c0dbb3a8638b3c7764
+SHA1: b66412f0c22e6d8e0c05bb4a4c31ad4c9af792f6
+SHA256: d57a2c7719e0bd8b0b7b3545cfcf2e3771c5e071b33fcedc22af480c7c4e0e9c
+
 Package: libdeflate-static
 Architecture: aarch64
 Installed-Size: 136

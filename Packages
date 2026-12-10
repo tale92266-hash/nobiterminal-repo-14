@@ -1832,6 +1832,20 @@ MD5sum: 10e2bbc9472d604d8a112013941ceace
 SHA1: 704bfec7d796a0ff26302c5adccc50310f488264
 SHA256: e92173ef2c27171ce3b15c36bdcd478330a1a01afa1ef13e729aed3094aa90ef
 
+Package: python-tflite-runtime
+Architecture: aarch64
+Installed-Size: 6860
+Maintainer: @termux
+Version: 2.22.0-1
+Homepage: https://www.tensorflow.org/lite
+Depends: python, python-numpy, python-pip
+Description: TensorFlow Lite Python bindings
+Filename: ./python-tflite-runtime_2.22.0-1_aarch64.deb
+Size: 1710612
+MD5sum: 43b3ca9c4c57902467b417b1efaeb7d1
+SHA1: 76dcedd4601277a1d68f4192b7ae72a76d515fc8
+SHA256: 27b1ec87e3f6d9ab217e2272c94fbd88e63c75e7b27a5520251498230b8cbcf5
+
 Package: python-tkinter
 Architecture: aarch64
 Installed-Size: 2704

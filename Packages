@@ -928,6 +928,33 @@ MD5sum: ff90d4ea267cc1f2e43246f64d69dad5
 SHA1: 562917cab48da4755e7c07599c28f874adc62f15
 SHA256: 0d4daa9594fbcc39a372dfe2822f35eca53d67b6faccda3538f448265209b8c1
 
+Package: libstemmer-static
+Architecture: aarch64
+Installed-Size: 1044
+Maintainer: @termux
+Version: 3.2.1-1
+Homepage: https://snowballstem.org/
+Depends: libstemmer (= 3.2.1-1)
+Description: Static libraries for libstemmer
+Filename: ./libstemmer-static_3.2.1-1_aarch64.deb
+Size: 133772
+MD5sum: 63e27b1d263a18d7559c10426777973b
+SHA1: 0e8836b5aff04998a4428ecfcee5ad69c21eec23
+SHA256: 9928260eeb39ecf22401c8eb675295f10767378fc9dea5d9828753b77471ba01
+
+Package: libstemmer
+Architecture: aarch64
+Installed-Size: 696
+Maintainer: @termux
+Version: 3.2.1-1
+Homepage: https://snowballstem.org/
+Description: Snowball compiler and stemming algorithms
+Filename: ./libstemmer_3.2.1-1_aarch64.deb
+Size: 108584
+MD5sum: b70328fd418de27f9ec962a64ae1d64c
+SHA1: d6cf1fd38558340b5450b75041ed5b8ee118ee4a
+SHA256: 5b829c906dbdd482e4da3fda0d51e1d5559514fe7c1f46d9ae63fa391e3db30e
+
 Package: libtd-static
 Architecture: aarch64
 Installed-Size: 135708
@@ -1698,6 +1725,19 @@ Size: 1555184
 MD5sum: f31b54f5e09fd3ab5ff93dfa446e7280
 SHA1: 50a600e0c1cc6b5b4e960b5cb8141f649ae81e27
 SHA256: 0b73b409fc56a9c2a13fcb9d0e76ad941cda3a276702c04777ce680fdadb806e
+
+Package: stemwords
+Architecture: aarch64
+Installed-Size: 676
+Maintainer: @termux
+Version: 3.2.1-1
+Homepage: https://snowballstem.org/
+Description: A command-line tool which uses libstemmer
+Filename: ./stemwords_3.2.1-1_aarch64.deb
+Size: 107964
+MD5sum: b2b4a79a16efc4eba48aa82220516051
+SHA1: 0efbfaffe6e49e5e90f3361e68a30a90a7eed555
+SHA256: b6cf14839628be2ce3cce999e76038b2213bf28a2468c157f16c9e4d78cff872
 
 Package: tinygo-common
 Architecture: all

@@ -1056,6 +1056,20 @@ MD5sum: cba5c1318a98f67490b6eba46e4e2849
 SHA1: cd41af1b9f76ec88956a22b17dce6e39e23c1f1e
 SHA256: 5ed104e6ee52d95e03c130aa97aa061d7cec1addb930c9231eed3eab4ed81c70
 
+Package: octomap
+Architecture: aarch64
+Installed-Size: 1420
+Maintainer: Pooya Moradi <pvonmoradi@gmail.com>
+Version: 2.0.1-1
+Homepage: https://github.com/OctoMap/octomap
+Depends: libc++
+Description: An efficient probabilistic 3D mapping framework based on octrees
+Filename: ./octomap_2.0.1-1_aarch64.deb
+Size: 191288
+MD5sum: 42387f2c474e32c43e06371bfca698ea
+SHA1: bd96555ec525629473f14fb980ab2bf91ea77a8f
+SHA256: 5f410ec97f1f05af12ed222490312da5aa8601d2b56f0151b1215fa1d252e1fb
+
 Package: ollama-backend-vulkan
 Architecture: aarch64
 Installed-Size: 25664

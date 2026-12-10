@@ -1925,6 +1925,20 @@ MD5sum: 2a48d01dca16d2351d2ba004a9c581b4
 SHA1: 67997d6feb2a05ad21321805673b40dc17adeb59
 SHA256: 3b79ba6b35fbb01ae9331b9dbc6c82c9f9ef57f5c6da1117f1a415751ffadf68
 
+Package: simdjson
+Architecture: aarch64
+Installed-Size: 11008
+Maintainer: @termux
+Version: 5.4.1-1
+Homepage: https://simdjson.org/
+Depends: libc++
+Description: A C++ library to see how fast we can parse JSON with complete validation
+Filename: ./simdjson_5.4.1-1_aarch64.deb
+Size: 425192
+MD5sum: 73c58bc4895e6ca2e35131b51fa4a4aa
+SHA1: a81f0847a0f7515c3bacf27fc09308b666b787cf
+SHA256: 7fe70b40e7f2c4bb4d4a174377fc39b9d3a8b8a01208b4fa29993eb15007b3f5
+
 Package: sops
 Architecture: aarch64
 Installed-Size: 52568

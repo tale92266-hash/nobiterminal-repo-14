@@ -1357,6 +1357,19 @@ MD5sum: 2a48d01dca16d2351d2ba004a9c581b4
 SHA1: 67997d6feb2a05ad21321805673b40dc17adeb59
 SHA256: 3b79ba6b35fbb01ae9331b9dbc6c82c9f9ef57f5c6da1117f1a415751ffadf68
 
+Package: sops
+Architecture: aarch64
+Installed-Size: 52568
+Maintainer: @termux
+Version: 3.13.3-2
+Homepage: https://github.com/getsops/sops
+Description: Simple and flexible tool for managing secrets
+Filename: ./sops_3.13.3-2_aarch64.deb
+Size: 10376664
+MD5sum: 809362ce6669c2153011f212c55af045
+SHA1: 0ba7aa1e44fa21b1f16b53d5ae811e7d6bd898aa
+SHA256: 25657c1ad86dcec56538750258ff4338860df469fdc3b355385094a0041b5000
+
 Package: speechd-data
 Architecture: all
 Installed-Size: 27796

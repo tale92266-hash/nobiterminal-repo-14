@@ -1992,3 +1992,16 @@ Size: 14255828
 MD5sum: 2ba865d6004876915f1fb68c19ab58fe
 SHA1: 8d963f2540d3559e1ff5d7f266616b52677bff63
 SHA256: 83f24a6c63cfb567039c9c98a8d41cc4c6647cbf48fd06e7b1592b5ad874a9e9
+
+Package: zoxide
+Architecture: aarch64
+Installed-Size: 1164
+Maintainer: @termux
+Version: 0.11.0-1
+Homepage: https://github.com/ajeetdsouza/zoxide
+Description: A faster way to navigate your filesystem
+Filename: ./zoxide_0.11.0-1_aarch64.deb
+Size: 384560
+MD5sum: dcdda19508d81bce008556f1358f3694
+SHA1: 1ec0f0c855b03826ba2a99fd80dd315e17b7c4b9
+SHA256: 7fc0b99f6e52bf45c448972963efa1f4bf2a95430df85e133ab67251c9f8a4d3

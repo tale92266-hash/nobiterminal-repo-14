@@ -1278,6 +1278,36 @@ MD5sum: 3b11ef8a333c4e959d8a77277ed76098
 SHA1: b23345a942d693938f9da4ea08f59f037a381e34
 SHA256: a8f78f79911cb400329bba005622622a37d4f3084a5fa0ebb9dba4519a7017d7
 
+Package: libxapian-static
+Architecture: aarch64
+Installed-Size: 9672
+Maintainer: @termux
+Version: 2.2.1-1
+Homepage: https://xapian.org
+Depends: libxapian (= 2.2.1-1)
+Description: Static libraries for libxapian
+Filename: ./libxapian-static_2.2.1-1_aarch64.deb
+Size: 1022812
+MD5sum: 5d266cdeccc51afa8b273f4c2f72aff0
+SHA1: 852922618a9130caa87210f2fca4d677d5a39394
+SHA256: e886ea76ebf06f12f16e2fad7b9d2e504327293e634894ecfbe199876a7280f5
+
+Package: libxapian
+Architecture: aarch64
+Installed-Size: 2572
+Maintainer: @termux
+Version: 2.2.1-1
+Homepage: https://xapian.org
+Breaks: libxapian-dev
+Depends: libc++, libuuid, zlib
+Replaces: libxapian-dev
+Description: Xapian search engine library
+Filename: ./libxapian_2.2.1-1_aarch64.deb
+Size: 586932
+MD5sum: e74c496ea415c21a6811cc6304442e65
+SHA1: 8f98e2f780de8b0bf7393390f5f68d59ac9548b6
+SHA256: efad15f48e982005478680f53c92e73e10069f3eb301fb8985a677ea81fffc20
+
 Package: loksh
 Architecture: aarch64
 Installed-Size: 344
@@ -2298,6 +2328,22 @@ Size: 644096
 MD5sum: 2c9044ccaedeaf7ba4a009078cc7ea6f
 SHA1: 8a6cb2b9e1cc4d838c50abab64770c97e9577584
 SHA256: 124fb873f74e135dd15887bc5ce92e38568a5c96356009e031df2ad382a59408
+
+Package: xapian-tools
+Architecture: aarch64
+Installed-Size: 764
+Maintainer: @termux
+Version: 2.2.1-1
+Homepage: https://xapian.org
+Depends: libxapian (= 2.2.1-1)
+Breaks: libxapian (<< 1.4.21)
+Replaces: libxapian (<< 1.4.21)
+Description: Basic tools for the Xapian search engine
+Filename: ./xapian-tools_2.2.1-1_aarch64.deb
+Size: 89332
+MD5sum: 9f18b1c599e76d4564e0f7e79c969d1a
+SHA1: 3e813f8ea1ebcd7a359a9bc00ba440a12b7790bc
+SHA256: d8151cba2e5e0a636a95889b6495d36f22e8f5fe494bf1684d2f307b56bc6935
 
 Package: z3
 Architecture: aarch64

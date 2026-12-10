@@ -1185,6 +1185,20 @@ MD5sum: 037faa5c11ddcef74b1bf02eac30216d
 SHA1: e5ef3b015f8368939f81765fa5788f3a1f376ce7
 SHA256: 4645fc45f62b39365263336d6fc867525f83b398219361329b278281559d321b
 
+Package: python-soxr
+Architecture: aarch64
+Installed-Size: 328
+Maintainer: DevGitPit <106362593+DevGitPit@users.noreply.github.com>
+Version: 1.2.0-1
+Homepage: https://github.com/dofuuz/python-soxr
+Depends: python, python-numpy, python-pip, libc++, libsoxr
+Description: Fast and high quality sample-rate conversion library for Python
+Filename: ./python-soxr_1.2.0-1_aarch64.deb
+Size: 82532
+MD5sum: 10e2bbc9472d604d8a112013941ceace
+SHA1: 704bfec7d796a0ff26302c5adccc50310f488264
+SHA256: e92173ef2c27171ce3b15c36bdcd478330a1a01afa1ef13e729aed3094aa90ef
+
 Package: python-tkinter
 Architecture: aarch64
 Installed-Size: 2704

@@ -1499,6 +1499,20 @@ MD5sum: a4215f8ee2cf4b1ed600e9b6a4f2852e
 SHA1: b70b22f0a8df517a33e72a0de9da3e027f6c28c8
 SHA256: cf2bd52626be517173572371b101d46e434c44bf229a36f344599787739642d2
 
+Package: python-sabyenc3
+Architecture: aarch64
+Installed-Size: 1192
+Maintainer: @termux
+Version: 10.5.0-1
+Homepage: https://github.com/sabnzbd/sabctools
+Depends: libc++, python
+Description: C implementations of functions for use within SABnzbd
+Filename: ./python-sabyenc3_10.5.0-1_aarch64.deb
+Size: 343956
+MD5sum: 2a1b9e75f9a671495c69cefbe038d6a2
+SHA1: 174b944cda4d476b46f7daad246c21b685004e24
+SHA256: a164f230834003566db0c04f98d808c3be260984ff906c723f05e18086cef42b
+
 Package: python-soxr
 Architecture: aarch64
 Installed-Size: 328

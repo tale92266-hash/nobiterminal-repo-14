@@ -894,6 +894,19 @@ MD5sum: db15029aa97a69b6b8ddc006727d9951
 SHA1: 50fab189ec33d0e150cbf2e16268ff7b2cdd8153
 SHA256: 2677ff0eeecb977f67d60c0b3478f324c61e5c80280222aed111496310b446cd
 
+Package: hwdata
+Architecture: all
+Installed-Size: 10488
+Maintainer: @termux
+Version: 0.414-1
+Homepage: https://github.com/vcrhonek/hwdata
+Description: Database of hardware identification and configuration data
+Filename: ./hwdata_0.414-1_all.deb
+Size: 1713216
+MD5sum: e6d23c818a974198b56037ba11c280de
+SHA1: db0471e452d45e71da62952983031f6aa7fa8a2c
+SHA256: 1f169d5b18759abb22273f9462d15e16c47d07a39b2bf27f497336c62f42b951
+
 Package: imagemagick-static
 Architecture: aarch64
 Installed-Size: 10088

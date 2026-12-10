@@ -1347,6 +1347,34 @@ MD5sum: c832f6ba05751b4d846d8de94f5f3915
 SHA1: b9333471f325885fab207fb546e8534ab5f29bc4
 SHA256: aa458c7661d444340effd5797f2d8c9ea0faffdaaeaca433faadac3c7c13f922
 
+Package: mruby-static
+Architecture: aarch64
+Installed-Size: 4120
+Maintainer: @termux
+Version: 4.1.0-1
+Homepage: https://mruby.org/
+Depends: mruby (= 4.1.0-1)
+Description: Static libraries for mruby
+Filename: ./mruby-static_4.1.0-1_aarch64.deb
+Size: 648588
+MD5sum: 200ea8c0d2cd001a1fbb449a80da74c0
+SHA1: d7ef3f622c53297dfefdefbf6a03ffe9e964b6fe
+SHA256: 5bc1706e6c88510c22d3daaf26a3d38af1e7a801f581874e3de139f8761dfc69
+
+Package: mruby
+Architecture: aarch64
+Installed-Size: 6160
+Maintainer: @termux
+Version: 4.1.0-1
+Homepage: https://mruby.org/
+Depends: libandroid-complex-math, readline
+Description: Lightweight implementation of the Ruby language
+Filename: ./mruby_4.1.0-1_aarch64.deb
+Size: 794928
+MD5sum: 541ad0c3de1c4fd6d8ee84f64065432b
+SHA1: 3678ce8ef5c1f4bd6b8dcff7e6ebd256b5aa9661
+SHA256: 3ad1a60bf47d4520a822c04c2e810b54db0cc7b24cf03319aa2212381e52d639
+
 Package: mycli
 Architecture: aarch64
 Installed-Size: 2832

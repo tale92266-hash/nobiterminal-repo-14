@@ -957,6 +957,34 @@ MD5sum: c12a64b509ef87ce50661ed44f2e310c
 SHA1: 50c3e9348eaf8fd007cd130ede94ba719dc14a9b
 SHA256: 0f02b2094d97c329cefde4c3dda75dfcea14f849735a19df7128b36fac732830
 
+Package: libliquid-dsp-static
+Architecture: aarch64
+Installed-Size: 1768
+Maintainer: @termux
+Version: 1.8.4-1
+Homepage: https://liquidsdr.org/
+Depends: libliquid-dsp (= 1.8.4-1)
+Description: Static libraries for libliquid-dsp
+Filename: ./libliquid-dsp-static_1.8.4-1_aarch64.deb
+Size: 315012
+MD5sum: 70cf9f0a5fa53ac1354a421d6dc8f9b4
+SHA1: 5b83bbb152019615aff1647ef4de99d89f21982a
+SHA256: 8b4dea2cd3d4aa11bbd9df175b321b2f1c5a7338fb5c9bb5012c02a181fc3cee
+
+Package: libliquid-dsp
+Architecture: aarch64
+Installed-Size: 1616
+Maintainer: @termux
+Version: 1.8.4-1
+Homepage: https://liquidsdr.org/
+Depends: fftw
+Description: Software-defined radio digital signal processing library
+Filename: ./libliquid-dsp_1.8.4-1_aarch64.deb
+Size: 352416
+MD5sum: faf238559d750460fe6fa2e804b18689
+SHA1: 994359d7cd919ed1c4250d9f6026df7841776b3a
+SHA256: ab415ac13d1e9268eb18ac27f44d15f91d7139a0f38a026ff38cb07c9d77f677
+
 Package: liblmdb-static
 Architecture: aarch64
 Installed-Size: 592

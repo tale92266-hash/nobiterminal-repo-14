@@ -2,16 +2,16 @@ Origin: NobiTerminal
 Label: NobiTerminal
 Suite: stable
 Codename: stable
-Date: Thu, 10 Dec 2026 09:35:23 GMT
+Date: Thu, 10 Dec 2026 10:23:32 GMT
 Architectures: aarch64 all
 Components: main
 Description: NobiTerminal custom-built packages for the com.nobiterminal prefix
 MD5Sum:
- 0e5e918a0e64546ffa5a7e91d86ce6d4            56333 Packages
- 5155b309f8f3433aae0ce903cb83b84e            18102 Packages.gz
+ c0cc04019269a271824a15b40bc0d7fa            57211 Packages
+ cdffb8b3ebe2a52b161de4c23170ff5a            18381 Packages.gz
 SHA1:
- a1b87e93a8f09f4c4b2515f144a05dea4a604ebb            56333 Packages
- 35200b813bcc3b5185405f7a32080737ecd66684            18102 Packages.gz
+ 690e210c2688c67114a9f689ac79ecceaad14deb            57211 Packages
+ 16ec4724c97bacd9a56e527fcec33917ece019a4            18381 Packages.gz
 SHA256:
- d16664ce5687157791fdb3af174be32391a0f6557101d024b84976663905b8d2            56333 Packages
- 36908af670a39ed4d5cd710952fd0e3b7124b20e19f6d9b73ffd4adbc54fe0a9            18102 Packages.gz
+ cbb4c309ed0d53432ed7362c3c27141542515c3ad73fefe1d204ae3c99fb331f            57211 Packages
+ 94fb43f4df432fc60d71a97b9248801c789465cb1c97e21adffdae6f0e0308cb            18381 Packages.gz

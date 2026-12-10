@@ -1342,6 +1342,21 @@ MD5sum: 3dc1f551339720f20e338766d9d2bdc8
 SHA1: 2fccbb2bb3c38c2eb981ebd5e3c970495529e79e
 SHA256: db4dbde20e6df50aa5e8550eb9be6aea8e31d8138e0fddc2902ebddbdd7166ef
 
+Package: proot-distro
+Architecture: all
+Installed-Size: 2256
+Maintainer: @termux
+Version: 5.11.0-1
+Homepage: https://github.com/termux/proot-distro
+Depends: proot (>= 5.1.107-71), python, python-pip
+Suggests: bash-completion, termux-api, zsh-completions
+Description: Termux official utility for managing proot'ed Linux distributions
+Filename: ./proot-distro_5.11.0-1_all.deb
+Size: 368804
+MD5sum: ae6d85fce8ba545591426fb37a469517
+SHA1: 012f2f71a7fda9df578b6905bf91ba29b73f9853
+SHA256: d1ed686067a2ec381ad72faa27508fcec138cd2b61bb5a46f5115aaee706754e
+
 Package: proot
 Architecture: aarch64
 Installed-Size: 388

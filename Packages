@@ -567,6 +567,293 @@ MD5sum: 097562431fdf8a2c632fe943ddc9babf
 SHA1: 0c3cf34eaf53e32bf7d5309a3ceb8f68f2ef2cea
 SHA256: a83d5f0735c163398d26778943107ff424251376624c419a8040e9e7e300c6be
 
+Package: qemu-common
+Architecture: aarch64
+Installed-Size: 349948
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libbz2, libcap-ng, libcurl, libgmp, libgnutls, libnettle, libnfs, libpixman, libssh, zlib, zstd
+Breaks: qemu-system-x86-64 (<< 1:8.0.0), qemu-system-x86-64-headless (<< 1:8.0.0)
+Replaces: qemu-system-x86-64 (<< 1:8.0.0), qemu-system-x86-64-headless (<< 1:8.0.0)
+Description: A set common files used by the QEMU emulators
+Filename: ./qemu-common_1:11.1.4-1_aarch64.deb
+Size: 21132712
+MD5sum: 1038113534d04b4de5a71531b0821f04
+SHA1: 09e2851fd37feeca79d79469595973c6af17a784
+SHA256: 906c1c157016df090fd669ca33a31f699962af5b278b825170a4dd6245edc849
+
+Package: qemu-system-aarch64-headless
+Architecture: aarch64
+Installed-Size: 30276
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: alsa-lib, dtc, glib, jack2, libbz2, libcurl, libdw, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, ncurses, pulseaudio, qemu-common, resolv-conf, zlib, zstd
+Description: A generic and open source machine emulator and virtualizer (headless)
+Filename: ./qemu-system-aarch64-headless_1:11.1.4-1_aarch64.deb
+Size: 3742040
+MD5sum: ea49fdc16ada79dc7d50497f35e2d53e
+SHA1: 486911b0dccd530c08dd21dbe7d04a00a444fa7e
+SHA256: 79d8133082f1caa8c5f8f91a3f5935379cbc07ad1e2ca9f54bff12ced1908478
+
+Package: qemu-system-arm-headless
+Architecture: aarch64
+Installed-Size: 27976
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: alsa-lib, dtc, glib, jack2, libbz2, libcurl, libdw, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, ncurses, pulseaudio, qemu-common, resolv-conf, zlib, zstd
+Description: A generic and open source machine emulator and virtualizer (headless)
+Filename: ./qemu-system-arm-headless_1:11.1.4-1_aarch64.deb
+Size: 3260344
+MD5sum: 21d0df1af29996febcf14be671ab1017
+SHA1: 9209a3b69d9716e043587f365ca32b3e77bc31da
+SHA256: 1b5da551c75aac574ec261a92fcfe7c6a565691ef91c6446dda1f6580bde3efd
+
+Package: qemu-system-i386-headless
+Architecture: aarch64
+Installed-Size: 25660
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: alsa-lib, dtc, glib, jack2, libbz2, libcurl, libdw, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, ncurses, pulseaudio, qemu-common, resolv-conf, zlib, zstd
+Description: A generic and open source machine emulator and virtualizer (headless)
+Filename: ./qemu-system-i386-headless_1:11.1.4-1_aarch64.deb
+Size: 2685048
+MD5sum: 627648a8f55fc84f26125d3eb58c8d6b
+SHA1: 57310ef5a40e50eadaf44db2733fe9ed8e01d8dc
+SHA256: 023618c4fcaf7b1866909281149c6ef1f5e3e4a4f7f3ee564d960a41beb58ec0
+
+Package: qemu-system-m68k-headless
+Architecture: aarch64
+Installed-Size: 7516
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: alsa-lib, dtc, glib, jack2, libbz2, libcurl, libdw, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, ncurses, pulseaudio, qemu-common, resolv-conf, zlib, zstd
+Description: A generic and open source machine emulator and virtualizer (headless)
+Filename: ./qemu-system-m68k-headless_1:11.1.4-1_aarch64.deb
+Size: 1823160
+MD5sum: f93461e482e1d385d49d1948cb2a14a4
+SHA1: e19a027d6ee98401402384a9c2abc66446dadfd4
+SHA256: afab7f3487ad9b810eb723dc9616725f28c0bd716970d7d8bdb166bf60fb5479
+
+Package: qemu-system-ppc-headless
+Architecture: aarch64
+Installed-Size: 13164
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: alsa-lib, dtc, glib, jack2, libbz2, libcurl, libdw, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, ncurses, pulseaudio, qemu-common, resolv-conf, zlib, zstd
+Description: A generic and open source machine emulator and virtualizer (headless)
+Filename: ./qemu-system-ppc-headless_1:11.1.4-1_aarch64.deb
+Size: 2636232
+MD5sum: 5cc8a48eb30aebaee98c42649a98779b
+SHA1: 79c134f4d7d90bdce16fcba17761a913715657ea
+SHA256: 780e5d296ebcbffaf13d5abc4609a52f7ddeab6744903e0d8e0fa9006eb5f09c
+
+Package: qemu-system-ppc64-headless
+Architecture: aarch64
+Installed-Size: 14076
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: alsa-lib, dtc, glib, jack2, libbz2, libcurl, libdw, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, ncurses, pulseaudio, qemu-common, resolv-conf, zlib, zstd
+Description: A generic and open source machine emulator and virtualizer (headless)
+Filename: ./qemu-system-ppc64-headless_1:11.1.4-1_aarch64.deb
+Size: 2893736
+MD5sum: eeb730d2f1bc65d0776dd2af69a2c16f
+SHA1: f13c645b809be8d4a921c5eb64da32b8ff318f4f
+SHA256: b9cf440a911b56348adbc1a1137933784b5b3d04c088a8bd3b41ad6ee164af1a
+
+Package: qemu-system-riscv32-headless
+Architecture: aarch64
+Installed-Size: 13376
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: alsa-lib, dtc, glib, jack2, libbz2, libcurl, libdw, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, ncurses, pulseaudio, qemu-common, resolv-conf, zlib, zstd
+Description: A generic and open source machine emulator and virtualizer (headless)
+Filename: ./qemu-system-riscv32-headless_1:11.1.4-1_aarch64.deb
+Size: 2565000
+MD5sum: 7c92234728b1ad86d832c85d5580362a
+SHA1: 758e17d944529b8d51b8b4257b1bffb527930105
+SHA256: baaaac2bf4f669c185c63ed9a20e8a07cc74fe3fd3ba7a638e3ca152754e3a6f
+
+Package: qemu-system-riscv64-headless
+Architecture: aarch64
+Installed-Size: 13484
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: alsa-lib, dtc, glib, jack2, libbz2, libcurl, libdw, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, ncurses, pulseaudio, qemu-common, resolv-conf, zlib, zstd
+Description: A generic and open source machine emulator and virtualizer (headless)
+Filename: ./qemu-system-riscv64-headless_1:11.1.4-1_aarch64.deb
+Size: 2596580
+MD5sum: 31a157caa685ec42a4791ff228da9ebb
+SHA1: 17af532b4a8f56120e05e8f81765aca3031929ac
+SHA256: be5f6048108923dd0b3c71c47f18c6507534577a827929de046bcafcd809eb08
+
+Package: qemu-system-x86-64-headless
+Architecture: aarch64
+Installed-Size: 25696
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: alsa-lib, dtc, glib, jack2, libbz2, libcurl, libdw, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, ncurses, pulseaudio, qemu-common, resolv-conf, zlib, zstd
+Conflicts: qemu-system-x86_64-headless
+Replaces: qemu-system-x86_64-headless
+Provides: qemu-system-x86_64-headless
+Description: A generic and open source machine emulator and virtualizer (headless)
+Filename: ./qemu-system-x86-64-headless_1:11.1.4-1_aarch64.deb
+Size: 2699668
+MD5sum: 41e031c2cd8932c8b0dfcaff9c1d4587
+SHA1: 58d2f6d2d9fe594a63f02ccaab046a566acf46a0
+SHA256: 50b8c372ac3123506ad619f54b33ba6864bc7d127f7d9d74b0eca13a462c2567
+
+Package: qemu-user-aarch64
+Architecture: aarch64
+Installed-Size: 4480
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
+Description: QEMU Linux user mode emulator
+Filename: ./qemu-user-aarch64_1:11.1.4-1_aarch64.deb
+Size: 1026960
+MD5sum: d68820215973f34c01bca9e2c1366c3d
+SHA1: 62c992a54c0cc5b661e60cc95695b8bdfe9eb526
+SHA256: 3c36b1e6a7f130866ff11bf15a39d1ad6a339a00ad6f4d150cb71796670007d7
+
+Package: qemu-user-arm
+Architecture: aarch64
+Installed-Size: 2756
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
+Description: QEMU Linux user mode emulator
+Filename: ./qemu-user-arm_1:11.1.4-1_aarch64.deb
+Size: 692524
+MD5sum: e5be541c0b13019736d40821acd43bac
+SHA1: ba0f97cd1923414351f3a522c1a9acb3af6726f5
+SHA256: e706b8b0d2cc7d33ee985df01164f92f834380898d6bd885d644676dabcc1223
+
+Package: qemu-user-i386
+Architecture: aarch64
+Installed-Size: 2280
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
+Description: QEMU Linux user mode emulator
+Filename: ./qemu-user-i386_1:11.1.4-1_aarch64.deb
+Size: 577004
+MD5sum: 3ec13a550fc24641656f86d3f981f2ad
+SHA1: 72723f776dbce6b03272513d2bb14b1a44522b09
+SHA256: daf5d8d2dc327595b3931b863e726496c199d8a0b0ee6bcf0e1458aacfc36fad
+
+Package: qemu-user-m68k
+Architecture: aarch64
+Installed-Size: 1944
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
+Description: QEMU Linux user mode emulator
+Filename: ./qemu-user-m68k_1:11.1.4-1_aarch64.deb
+Size: 501744
+MD5sum: 4865127b28cc3bbceec650ca3d338627
+SHA1: fc94f8693c14a3e8b5c488a5549635a1f55cb73a
+SHA256: 98e5c1fead86699bbb941cb2ebd3fac2e04ca2e5af91c685b027cef76c1c835c
+
+Package: qemu-user-ppc64
+Architecture: aarch64
+Installed-Size: 2420
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
+Description: QEMU Linux user mode emulator
+Filename: ./qemu-user-ppc64_1:11.1.4-1_aarch64.deb
+Size: 629960
+MD5sum: 56ef514031d808f703078f9c13557ddc
+SHA1: a5533377f17600a30b90b1a260298b36841c74bc
+SHA256: 292a071df37a6e5f9674e2eda9d90144c7f051d8ae1b6289acc9db22a8598bc6
+
+Package: qemu-user-ppc
+Architecture: aarch64
+Installed-Size: 2368
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
+Description: QEMU Linux user mode emulator
+Filename: ./qemu-user-ppc_1:11.1.4-1_aarch64.deb
+Size: 618060
+MD5sum: 69a6fe26143533efb3b602e6dc7081a8
+SHA1: fe015931351faf839b31a0a692da897b020843bf
+SHA256: b3a6a76c53345776dd90da210622c0ad944c6c52375131c9b8bb8e48a7cb01ef
+
+Package: qemu-user-riscv32
+Architecture: aarch64
+Installed-Size: 2712
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
+Description: QEMU Linux user mode emulator
+Filename: ./qemu-user-riscv32_1:11.1.4-1_aarch64.deb
+Size: 600576
+MD5sum: cbeb334e5929b824974fc404f5c21058
+SHA1: 74150cbb77027b64a03a55e06373327216acd856
+SHA256: a3bd7d23d29e60d14b70550ecfc3cfb6cf470b3d3e80d6ff78a2f515f84d2f11
+
+Package: qemu-user-riscv64
+Architecture: aarch64
+Installed-Size: 2736
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
+Description: QEMU Linux user mode emulator
+Filename: ./qemu-user-riscv64_1:11.1.4-1_aarch64.deb
+Size: 603720
+MD5sum: 25680c45fa5980a0d6f24c663db1b858
+SHA1: 18bec186e86eb8314643928e054ef3d29c408008
+SHA256: 585b523135580f7c2800fc2db323714c0392e64fc7fee712877b655d0967ab32
+
+Package: qemu-user-x86-64
+Architecture: aarch64
+Installed-Size: 2264
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
+Breaks: qemu-user-x86_64
+Replaces: qemu-user-x86_64
+Description: QEMU Linux user mode emulator
+Filename: ./qemu-user-x86-64_1:11.1.4-1_aarch64.deb
+Size: 571660
+MD5sum: 1304798a8e65bad5ee5083e85976892e
+SHA1: 6c8d8699d6ed020b3ba7d4624e2656106cae656c
+SHA256: 61f7448c6c3d254eb690602ba0ffebe1f7c3fb8a32a87472ea5234d283a3ae06
+
+Package: qemu-utils
+Architecture: aarch64
+Installed-Size: 5788
+Maintainer: @termux
+Version: 1:11.1.4-1
+Homepage: https://www.qemu.org
+Depends: glib, libbz2, libcurl, libgmp, libgnutls, libnettle, libnfs, libpixman, libssh, zlib, zstd
+Description: A set of utilities for working with the QEMU emulators
+Filename: ./qemu-utils_1:11.1.4-1_aarch64.deb
+Size: 978484
+MD5sum: fbf9bbdece1f494f5fec951094702f36
+SHA1: 4f972f5bd00b80985e67c5462d1a112616693a4b
+SHA256: b9d6f1b44bf26fbac8db1dfeef6977aaf6afc330406d757076752d33cec52e55
+
 Package: railway-cli
 Architecture: aarch64
 Installed-Size: 16944

@@ -2119,6 +2119,20 @@ MD5sum: 9ac4d03c586b571fac6f348e80b6f886
 SHA1: 055b6b575611617f89609cc154905ad3ee513695
 SHA256: 1f041b7784d5b608e998cd4ba34018ae75aa3b01e24c39084ca87187f31bd0bc
 
+Package: vulkan-extension-layer
+Architecture: aarch64
+Installed-Size: 3436
+Maintainer: @termux
+Version: 1.4.370-1
+Homepage: https://github.com/KhronosGroup/Vulkan-ExtensionLayer
+Depends: libc++, vulkan-loader
+Description: Vulkan Extension Layer
+Filename: ./vulkan-extension-layer_1.4.370-1_aarch64.deb
+Size: 451684
+MD5sum: a4bf46f318321e6d560f4d7cf69a5335
+SHA1: 945355bfec217ad3229ebaba7b4bfc4215eb8f54
+SHA256: 1baad644fefca5d084dc2d2ece9684a7b24acbdfe452d60f340d0cf109f98d74
+
 Package: vulkan-tools
 Architecture: aarch64
 Installed-Size: 2296
@@ -2132,6 +2146,19 @@ Size: 415392
 MD5sum: 0fb105f4a08b6f27c0a397c5cb7d0507
 SHA1: fc0e1b503bf7ac51b353d00c6d552e35f8c9ff13
 SHA256: 938c1387aeefcebd30160b16a26fbe05aac950bf72aeeff411614d5a4f98d738
+
+Package: vulkan-utility-libraries
+Architecture: aarch64
+Installed-Size: 8428
+Maintainer: @termux
+Version: 1.4.370-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Utility-Libraries
+Description: Utility Libraries for Vulkan
+Filename: ./vulkan-utility-libraries_1.4.370-1_aarch64.deb
+Size: 644096
+MD5sum: 2c9044ccaedeaf7ba4a009078cc7ea6f
+SHA1: 8a6cb2b9e1cc4d838c50abab64770c97e9577584
+SHA256: 124fb873f74e135dd15887bc5ce92e38568a5c96356009e031df2ad382a59408
 
 Package: z3
 Architecture: aarch64

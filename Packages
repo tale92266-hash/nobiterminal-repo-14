@@ -885,6 +885,25 @@ MD5sum: cdcba24aca75c41fa62488a7c1814a7b
 SHA1: 9a0c08f64eec3786c8d9fc64f2b561277af2cd5b
 SHA256: da57c75cb1436e406cb340ccfad5b3475efba544f2c26221e49b64085214f095
 
+Package: nodejs
+Architecture: aarch64
+Installed-Size: 51168
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 26.14.0-1
+Homepage: https://nodejs.org/
+Breaks: nodejs-dev
+Depends: libc++, openssl, c-ares, libicu, libsqlite, zlib, libffi
+Conflicts: nodejs-lts, nodejs-current
+Recommends: npm
+Replaces: nodejs-current, nodejs-dev
+Suggests: clang, make, pkg-config, python
+Description: Open Source, cross-platform JavaScript runtime environment
+Filename: ./nodejs_26.14.0-1_aarch64.deb
+Size: 10586692
+MD5sum: ec47534e94766d70093ee904200318bd
+SHA1: 4cd10d70d8fabb422d7f1a618cb3755cef9b2abd
+SHA256: 9fab42c4778159a8583f3f9bdc348579a47e9942591198f0e115695024998039
+
 Package: notcurses-data
 Architecture: all
 Installed-Size: 6500
@@ -1330,6 +1349,20 @@ Size: 6731944
 MD5sum: cc9c4684e2a3e635aa71be39a7127568
 SHA1: f518675215115dea620a0f274e3bc1104cbb3131
 SHA256: b135fe805ededd1cf9a5a971d46eaa9deeb614d11b336b6257d739b069ad038a
+
+Package: rqbit
+Architecture: aarch64
+Installed-Size: 14584
+Maintainer: DevGitPit <106362593+DevGitPit@users.noreply.github.com>
+Version: 9.1.0-1
+Homepage: https://github.com/ikatson/rqbit
+Depends: openssl
+Description: A bittorrent command line client and server
+Filename: ./rqbit_9.1.0-1_aarch64.deb
+Size: 3969272
+MD5sum: 26f8fcefc28646f0910ab3456ac21acf
+SHA1: ff77ad2f3d6a924c7c87946a6d5f0b29a858b563
+SHA256: bd4708219c5f0287663fea327068a7aa2c7ed68e70dda5cb12ed681e96b8b98e
 
 Package: seanime
 Architecture: aarch64

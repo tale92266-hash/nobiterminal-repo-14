@@ -2163,6 +2163,35 @@ MD5sum: b2b4a79a16efc4eba48aa82220516051
 SHA1: 0efbfaffe6e49e5e90f3361e68a30a90a7eed555
 SHA256: b6cf14839628be2ce3cce999e76038b2213bf28a2468c157f16c9e4d78cff872
 
+Package: ta-lib-static
+Architecture: aarch64
+Installed-Size: 4204
+Maintainer: @termux
+Version: 0.8.4-1
+Homepage: https://ta-lib.org/
+Depends: ta-lib (= 0.8.4-1)
+Description: Static libraries for ta-lib
+Filename: ./ta-lib-static_0.8.4-1_aarch64.deb
+Size: 718408
+MD5sum: 79ee059cebccabed07739129711767ae
+SHA1: 6c622a431a3b6a62aa3d440aab6e4251e75d2331
+SHA256: a330f45c6fa586c48a7526ee679e91ba10a8dfbfe5d594fa70c157d9a016f958
+
+Package: ta-lib
+Architecture: aarch64
+Installed-Size: 4036
+Maintainer: @termux
+Version: 0.8.4-1
+Homepage: https://ta-lib.org/
+Breaks: talib
+Replaces: talib
+Description: Technical analysis library with indicators like ADX
+Filename: ./ta-lib_0.8.4-1_aarch64.deb
+Size: 699916
+MD5sum: 3405a831ad3f4b358eb1e28d5d52de34
+SHA1: 688859ac05e9b9b7d0d0b5c25672d0d8a855cfac
+SHA256: 77c663dec091dc6ed183c16f7fb68f0e8d5578267100e016c268f082c1c9964b
+
 Package: tinygo-common
 Architecture: all
 Installed-Size: 1077044

@@ -1,3 +1,17 @@
+Package: aspnetcore-runtime-10.0
+Architecture: aarch64
+Installed-Size: 26684
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-runtime-10.0 (= 10.0.16-4)
+Description: ASP.NET Core 10.0 Runtime
+Filename: ./aspnetcore-runtime-10.0_10.0.16-4_aarch64.deb
+Size: 7132896
+MD5sum: a47a428f696dd06162f50a7f924819bf
+SHA1: cb8ea94f77ddb3f2e49b801090e41b8166988f45
+SHA256: 0c7391c54656df062d4a290c748a06a5877fa569bb539d5960906528d2ad5e55
+
 Package: aspnetcore-runtime-11.0
 Architecture: aarch64
 Installed-Size: 26556
@@ -12,6 +26,20 @@ MD5sum: c428c8e5ed32a25d6f4ef3436fcf22c3
 SHA1: b25f53fdc87fbafa8cde545245dbe85eb1ccccd8
 SHA256: 19fc77f1b7feba76ed96aea07ac9f887ac122872220014993051604b2eff44e0
 
+Package: aspnetcore-runtime-dbg-10.0
+Architecture: aarch64
+Installed-Size: 5860
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: aspnetcore-runtime-10.0 (= 10.0.16-4)
+Description: ASP.NET Core 10.0 Runtime Managed Debug Symbols
+Filename: ./aspnetcore-runtime-dbg-10.0_10.0.16-4_aarch64.deb
+Size: 1560324
+MD5sum: df239a54be3711b4cbc0740e42378b73
+SHA1: daa86f03d85ced701c3056b42dba8381e77f2d94
+SHA256: efab10332fc8b70a56454c3266aa3ee452563e1e1e28d9d1fb329ee72a14d269
+
 Package: aspnetcore-runtime-dbg-11.0
 Architecture: aarch64
 Installed-Size: 5924
@@ -25,6 +53,20 @@ Size: 1673736
 MD5sum: b6c0d4cce809a19cc03a03d96c1866d5
 SHA1: 4bbfe430728335013a386211929bd9f1d8c88f43
 SHA256: 75796e1d5d2736eaaf5fea8ee933df2cd5f87b7cdeecf5e71ef3c28ec9ccf0dd
+
+Package: aspnetcore-targeting-pack-10.0
+Architecture: aarch64
+Installed-Size: 47272
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: ASP.NET Core 10.0 Targeting Pack
+Filename: ./aspnetcore-targeting-pack-10.0_10.0.16-4_aarch64.deb
+Size: 3416280
+MD5sum: 7bc9ecf9fbf46d2d78143a420531e1d4
+SHA1: 45e4b7eec8f7916db3b0967329d032c5e34801d7
+SHA256: c49fc310124ed7c8a85eca9fe75f59d2ba0507783065ba7a96263458821bbea7
 
 Package: aspnetcore-targeting-pack-11.0
 Architecture: aarch64
@@ -137,6 +179,19 @@ MD5sum: f5e708262854097a948dfa60d20cb4a9
 SHA1: a486ef90f05990d267029b6d283c19910f7939b5
 SHA256: 521fce0287d2642e3abac955f3059046cb1aa3d0923100c479103f6f35bfdbda
 
+Package: dotnet-apphost-pack-10.0
+Architecture: aarch64
+Installed-Size: 9828
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Description: .NET 10.0 Targeting Pack
+Filename: ./dotnet-apphost-pack-10.0_10.0.16-4_aarch64.deb
+Size: 2622580
+MD5sum: 7cc9a4e2993934a99d6414bcdcdec1fe
+SHA1: 4467eed741dd96456b34b671118bbed2f7e58dd0
+SHA256: 719aa0d6755522e4b17391bee3d52d202ac394d079d915e39ef7a1f8e68bd134
+
 Package: dotnet-apphost-pack-11.0
 Architecture: aarch64
 Installed-Size: 8156
@@ -149,6 +204,20 @@ Size: 2494124
 MD5sum: 36228a03a69d43f69eee0dc81e17f62b
 SHA1: 3d67358024ceb5f3cc483c85187d106db674e63a
 SHA256: e8490a6fa92cd441a73a7ead9c5c53ec09be51e9fa3a2a213e7bf9196749c26c
+
+Package: dotnet-host-10.0
+Architecture: aarch64
+Installed-Size: 572
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Conflicts: dotnet-host-8.0, dotnet-host-9.0
+Description: .NET 10.0 Host
+Filename: ./dotnet-host-10.0_10.0.16-4_aarch64.deb
+Size: 184376
+MD5sum: 1102338a6f56447a814203c30eb49a5e
+SHA1: 4f862b9c62d11472d87cfa0015b85d83b21f47cb
+SHA256: bae72909dcb81019a06c95c75c32fb4c53bf85c21d2c6ebd61c768ae78926998
 
 Package: dotnet-host-11.0
 Architecture: aarch64
@@ -178,6 +247,20 @@ MD5sum: 9f0a8517497a1d15d8240f7b26c8b005
 SHA1: 84a9f8ee4e6b2ebaf33e26904ae730194ab4bb82
 SHA256: dff08807ed8067227724464055f276cc2d7bea11d12f9946ecf60ec19dc58ad4
 
+Package: dotnet-hostfxr-10.0
+Architecture: aarch64
+Installed-Size: 480
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: .NET 10.0 Host Resolver
+Filename: ./dotnet-hostfxr-10.0_10.0.16-4_aarch64.deb
+Size: 144736
+MD5sum: 7ac57fb2917122033ae004a61508a51b
+SHA1: 3e355ce5ba3c007ebbe8a1323b75f41053068b4b
+SHA256: 64f85a45a69210751c519a5c210184f684a5c8e448aac9b56ddab558fb58959f
+
 Package: dotnet-hostfxr-11.0
 Architecture: aarch64
 Installed-Size: 384
@@ -206,6 +289,20 @@ MD5sum: c420681b688a6dcd024eff528418b7cd
 SHA1: 19b9b6ea99c0a5344d6695eaf6028a5cc665f3c4
 SHA256: 434ac076564625b7667c04a57d0b758333b6aa5ccc02fd7bd7ce327d8e08ee2b
 
+Package: dotnet-runtime-dbg-10.0
+Architecture: aarch64
+Installed-Size: 8984
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-runtime-10.0 (= 10.0.16-4)
+Description: .NET 10.0 Runtime Managed Debug Symbols
+Filename: ./dotnet-runtime-dbg-10.0_10.0.16-4_aarch64.deb
+Size: 2638912
+MD5sum: 80ac88e296c7ba99bce9c3cf97bbbcd0
+SHA1: c42ca44aef882bc3c0ce829075d08e01f5b817ab
+SHA256: 92d4a5b41e40c628978e5c48e3240e08d94af5859f6d6da09c2ae4b1884b35d3
+
 Package: dotnet-runtime-dbg-11.0
 Architecture: aarch64
 Installed-Size: 9800
@@ -219,6 +316,20 @@ Size: 3181492
 MD5sum: b25edceeb80b13da1a42840eaa80f9cb
 SHA1: 3863461d2fd2e1cffac41dfc51e7c9fd86f74598
 SHA256: eef63fd678b7406daa71cc0c0fc2ad9124687eb3d2682135eb0e0026feb9cd44
+
+Package: dotnet-sdk-dbg-10.0
+Architecture: aarch64
+Installed-Size: 16376
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-sdk-10.0 (= 10.0.16-4)
+Description: .NET 10.0 SDK Managed Debug Symbols
+Filename: ./dotnet-sdk-dbg-10.0_10.0.16-4_aarch64.deb
+Size: 2836512
+MD5sum: 42681d5eeaaee8f56f06d7f2de962191
+SHA1: 8cf56045402df9dbab8a5a4d26348a86c0fdbf16
+SHA256: edb4c31aaa5991d07f5bfd27a9303c9390a9c72cd904b9a86c3feea78ecba1bb
 
 Package: dotnet-sdk-dbg-11.0
 Architecture: aarch64
@@ -234,6 +345,20 @@ MD5sum: b55eb8f52bcd8400b53ab83e973f6b2c
 SHA1: a8db2cfb831a55a0073b9906fb16a87bef75a597
 SHA256: d9fcd6c6af6f275bbbb37fcae3d1cf0fb3435845a5f3b499cdcf70a14d02b091
 
+Package: dotnet-targeting-pack-10.0
+Architecture: aarch64
+Installed-Size: 40552
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: .NET 10.0 Targeting Pack
+Filename: ./dotnet-targeting-pack-10.0_10.0.16-4_aarch64.deb
+Size: 2981848
+MD5sum: fcce4e63e50f27f1644a4b67f56c33d9
+SHA1: 713b7cf21e4d5a34ed05987347e3d531e0d907fc
+SHA256: f6e1e5e9ef492962b8afe3525290e667bb8db130a2203baf68ed62035b42189a
+
 Package: dotnet-targeting-pack-11.0
 Architecture: aarch64
 Installed-Size: 43304
@@ -248,6 +373,20 @@ MD5sum: 49ea5d9f6d9b335e9fafb44f97b3344f
 SHA1: 472e13c136b3f4f1a9f69d75095f62167833b86a
 SHA256: 52d1d6dd0f950b51dce7067b81a36b22574f5822f5f9818dc4c763ccefc6974a
 
+Package: dotnet-templates-10.0
+Architecture: aarch64
+Installed-Size: 10312
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: .NET 10.0 Templates
+Filename: ./dotnet-templates-10.0_10.0.16-4_aarch64.deb
+Size: 2931816
+MD5sum: 1e8830d0212bbb0b072b71f64138504a
+SHA1: 1583ad03aefdbcba9ae09ea31498eb82b701a994
+SHA256: c8c4e897b21d8183c3316949e7e10022c1d2aacd2b7257fd911bfab625e90da2
+
 Package: dotnet-templates-11.0
 Architecture: aarch64
 Installed-Size: 10428
@@ -261,6 +400,22 @@ Size: 3026084
 MD5sum: e45deb96e0ddcc9869bc9123669d1527
 SHA1: 58d84e8ffef7909e504e523d7d5f0add1647d939
 SHA256: e159c964c62de9c8e14376c19158268ead219e8d63e8f03d60c9222ca96f97b3
+
+Package: dotnet10.0
+Architecture: aarch64
+Installed-Size: 52
+Maintainer: @termux
+Version: 10.0.16-4
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: aspnetcore-runtime-10.0, dotnet-host, dotnet-runtime-10.0
+Conflicts: dotnet8.0, dotnet9.0
+Suggests: dotnet-sdk-10.0
+Description: .NET 10.0
+Filename: ./dotnet10.0_10.0.16-4_aarch64.deb
+Size: 1696
+MD5sum: dd95f15b6ee9b844b886eea861658032
+SHA1: c409f43b44910b9c429f7e007e42b828feb4dc21
+SHA256: 213889c91f601e9a0dbeef7dc48be7e0e2742eb2c84bc1e174177b0d4bcfbb97
 
 Package: dotnet11.0
 Architecture: aarch64

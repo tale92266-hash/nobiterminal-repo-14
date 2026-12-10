@@ -687,6 +687,21 @@ MD5sum: 5d030db7e275ce64251273a411a13868
 SHA1: 522bc9bac5e0ba3cec4c16b069ea6ecd4d684fc0
 SHA256: ec4a3f22ed72222e006da33ad86639bf0d88aa33ef7bd5ba20c77e4827532f91
 
+Package: libghostty-vt
+Architecture: aarch64
+Installed-Size: 24376
+Maintainer: @termux
+Version: 1.0.2-1
+Homepage: https://ghostty.org
+Breaks: ghostty (<< 1.4.0-2), ghostty-static (<< 1.4.0-2)
+Replaces: ghostty (<< 1.4.0-2), ghostty-static (<< 1.4.0-2)
+Description: Terminal emulation library from the Ghostty project
+Filename: ./libghostty-vt_1.0.2-1_aarch64.deb
+Size: 3782460
+MD5sum: 3f497686f2b1d907198d3775de7486f4
+SHA1: f9c3b4c023851a32b8ccab7bcc29df9efdc5839c
+SHA256: 2210f761460c48d6dedbde007d927e1aefa6993bc59f52ad63717e64d7ea7acf
+
 Package: libksba-static
 Architecture: aarch64
 Installed-Size: 468

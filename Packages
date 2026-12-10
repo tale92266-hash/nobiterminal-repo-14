@@ -109,6 +109,61 @@ MD5sum: 9f0a8517497a1d15d8240f7b26c8b005
 SHA1: 84a9f8ee4e6b2ebaf33e26904ae730194ab4bb82
 SHA256: dff08807ed8067227724464055f276cc2d7bea11d12f9946ecf60ec19dc58ad4
 
+Package: emscripten-binaryen
+Architecture: aarch64
+Installed-Size: 19212
+Maintainer: @termux
+Version: 7.0.4-1
+Homepage: https://emscripten.org
+Depends: libc++
+Description: Emscripten-compatible Binaryen
+Filename: ./emscripten-binaryen_7.0.4-1_aarch64.deb
+Size: 3793448
+MD5sum: ad490f10508f63ee3b2938891f66d022
+SHA1: 9f4761e5acf97297d4fa0cf2030c42ed18fd96d1
+SHA256: b3fa4734c64897e4a4655d2886c5df159f9f5fd5a738e30aa94b8b953a805748
+
+Package: emscripten-llvm
+Architecture: aarch64
+Installed-Size: 180812
+Maintainer: @termux
+Version: 7.0.4-1
+Homepage: https://emscripten.org
+Depends: libc++
+Description: Emscripten-compatible LLVM
+Filename: ./emscripten-llvm_7.0.4-1_aarch64.deb
+Size: 38035484
+MD5sum: 0df5083dfcf4547028e536b2d8b4911e
+SHA1: 00d721d067e525171a9a672fe33eacb1fe7e616c
+SHA256: 6785f28de71493cfbbda7eff2746a0f26e469664c22587ad1a1d9677eac5c8f0
+
+Package: emscripten-tests-third-party
+Architecture: all
+Installed-Size: 83492
+Maintainer: @termux
+Version: 7.0.4-1
+Homepage: https://emscripten.org
+Description: Emscripten third party test suite files
+Filename: ./emscripten-tests-third-party_7.0.4-1_all.deb
+Size: 9610476
+MD5sum: 9152eb9d408d0b75ff33175c24a867ce
+SHA1: 160102b945b033f120dd43c1a33a6a1c61776724
+SHA256: 6bd9461fffe85f72ddcc5074b6755c5cbe331b9ded9ecc0005ee1f0aedee8987
+
+Package: emscripten
+Architecture: all
+Installed-Size: 98516
+Maintainer: @termux
+Version: 7.0.4-1
+Homepage: https://emscripten.org
+Depends: nodejs-lts | nodejs, python, emscripten-binaryen, emscripten-llvm
+Description: Emscripten: An LLVM-to-WebAssembly Compiler
+Filename: ./emscripten_7.0.4-1_all.deb
+Size: 15620988
+MD5sum: ffc7004c962623085c2eab2894fd9abb
+SHA1: 2af8f981fde191549869013d7d97d4bf8fac0540
+SHA256: 981a5124e6cb74cc9cdee638336bb6d3a7794e6f84d57b05be87779a55115d57
+
 Package: fastfetch
 Architecture: aarch64
 Installed-Size: 3700

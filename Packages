@@ -24,6 +24,20 @@ MD5sum: f61fd5cce5bd56efbd81331e6f5d0bec
 SHA1: b3eea54148826d76bb7ccff72555bf97d581e0e0
 SHA256: c742b253fe83ad6e4e94004b44219e38b4a9932a3d62785a8b202a439a7d5c4a
 
+Package: android-tools
+Architecture: aarch64
+Installed-Size: 16832
+Maintainer: @termux
+Version: 37.0.1-1
+Homepage: https://developer.android.com/
+Depends: abseil-cpp, brotli, fmt, libc++, liblz4, libprotobuf, pcre2, zlib, zstd
+Description: Android platform tools
+Filename: ./android-tools_37.0.1-1_aarch64.deb
+Size: 2409896
+MD5sum: a57224561b7630befb5b3782b54e7ea8
+SHA1: 133b6d3a5a43b364f36be95006b2fedf0cc162f2
+SHA256: 92d7d9aa3cd29bc77a8f1b8014db34dde2f88d243653cb66cb4804c2c3f149a6
+
 Package: aspnetcore-runtime-10.0
 Architecture: aarch64
 Installed-Size: 26684

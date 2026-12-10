@@ -82,6 +82,19 @@ MD5sum: 4d7fde1cfef11b62ee48dd9c99b15157
 SHA1: 5637807a281e717cd101925453215e1d39ccedd2
 SHA256: 6b4cd3459179359bb8f66743c4bf3ec7740b4e41ca1c313b56401e9d18e3b5f4
 
+Package: astyle
+Architecture: aarch64
+Installed-Size: 1068
+Maintainer: @termux
+Version: 3.6.29-1
+Homepage: https://astyle.sourceforge.net/
+Description: Source code formatter for C-like programming languages
+Filename: ./astyle_3.6.29-1_aarch64.deb
+Size: 222072
+MD5sum: 65a80073cd156e8c591dbaa84a1565cd
+SHA1: 6d81fbdc2907ed6bfb37b878f1c213622d86b89e
+SHA256: a0c5bbfe9a8b92d17421889ad0b66ef70e6cf56a2f4b2b68661031242e3641fc
+
 Package: atuin
 Architecture: aarch64
 Installed-Size: 58088

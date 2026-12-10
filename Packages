@@ -972,6 +972,20 @@ MD5sum: 93936ba9a5ddd1e130137430a8cfdbfd
 SHA1: 93da5f3a60672ca5daefc0ffcd66e30e4cda3c53
 SHA256: 48d1347c1b3a54f3dba44c2b75b067871a46779558b03e378d10032d73d28171
 
+Package: powershell
+Architecture: aarch64
+Installed-Size: 89592
+Maintainer: @termux
+Version: 7.7.1-1
+Homepage: https://learn.microsoft.com/en-us/powershell/
+Depends: dotnet-host, dotnet-runtime-11.0, libc++, libpsl-native, openssl, zlib
+Description: Cross-platform automation and configuration tool/framework
+Filename: ./powershell_7.7.1-1_aarch64.deb
+Size: 17790228
+MD5sum: 3dc1f551339720f20e338766d9d2bdc8
+SHA1: 2fccbb2bb3c38c2eb981ebd5e3c970495529e79e
+SHA256: db4dbde20e6df50aa5e8550eb9be6aea8e31d8138e0fddc2902ebddbdd7166ef
+
 Package: python-tkinter
 Architecture: aarch64
 Installed-Size: 2704

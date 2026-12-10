@@ -1979,6 +1979,20 @@ MD5sum: cb158586eb46f68b3b55c68689060be0
 SHA1: 6366e3dfeef3c5f537062cbd45fc1eb9a8fe5f51
 SHA256: 43b851e646b6d86aa600d5e52cf85f2c18dfb994b9a5c4912663a918d9251079
 
+Package: vis
+Architecture: aarch64
+Installed-Size: 1732
+Maintainer: @termux
+Version: 0.9-p20250111-2
+Homepage: https://www.brain-dump.org/projects/vis/
+Depends: lua55, libunibilium, libtermkey, lua-lpeg, ncurses
+Description: Modern, legacy free, simple yet efficient vim-like editor
+Filename: ./vis_0.9-p20250111-2_aarch64.deb
+Size: 321388
+MD5sum: 9ac4d03c586b571fac6f348e80b6f886
+SHA1: 055b6b575611617f89609cc154905ad3ee513695
+SHA256: 1f041b7784d5b608e998cd4ba34018ae75aa3b01e24c39084ca87187f31bd0bc
+
 Package: vulkan-tools
 Architecture: aarch64
 Installed-Size: 2296

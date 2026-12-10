@@ -1,3 +1,16 @@
+Package: age
+Architecture: aarch64
+Installed-Size: 10548
+Maintainer: @termux
+Version: 1:1.4.0-1
+Homepage: https://github.com/FiloSottile/age
+Description: A simple, modern and secure encryption tool with small explicit keys, no config options, and UNIX-style composability
+Filename: ./age_1:1.4.0-1_aarch64.deb
+Size: 2072320
+MD5sum: 9368c39b2cb8a3c1bcd0ee032c7126eb
+SHA1: a81875469de161316e323806f80248a9896cae06
+SHA256: 703332e4dae8df57f11563972147c0b23031397c50105c8d7290a2098cb28cf2
+
 Package: aspnetcore-runtime-10.0
 Architecture: aarch64
 Installed-Size: 26684

@@ -2274,6 +2274,19 @@ MD5sum: 90d6d1a982d2c81cfd3e363e68a58eaf
 SHA1: cb6d8e0ac2c41527d233159a48ccd9e66651243a
 SHA256: d5069d5d3da37713f57f4c956f4faa4a34810d96250793bce988d03abb2d09c5
 
+Package: topgrade
+Architecture: aarch64
+Installed-Size: 7088
+Maintainer: @termux
+Version: 18.0.0-1
+Homepage: https://github.com/topgrade-rs/topgrade/
+Description: Upgrade all the things
+Filename: ./topgrade_18.0.0-1_aarch64.deb
+Size: 1984816
+MD5sum: 019a94061b377fd8e15c1f7077611c8e
+SHA1: e89dd9bec01f3ed8c503051827d00b753171e0af
+SHA256: 2a492b3e03917f968325b357b8c0ff16f837ef62c0a78c445a8c558a26c93e94
+
 Package: turbo
 Architecture: aarch64
 Installed-Size: 57420

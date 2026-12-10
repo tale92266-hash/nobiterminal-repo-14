@@ -1481,6 +1481,49 @@ MD5sum: df919a99f4733e470b4ada26e4f24772
 SHA1: 85833024bb97e849528b0cd322cc412ff6c54602
 SHA256: a55a14fdab593c8492638d02c73017cafa54d76566be2713c346ddda91f7771a
 
+Package: virglrenderer-android
+Architecture: aarch64
+Installed-Size: 28
+Maintainer: @twaik
+Version: 1.3.0-4
+Homepage: https://virgil3d.github.io/
+Depends: virglrenderer-bin, angle-android
+Description: A virtual 3D GPU for use inside qemu virtual machines over OpenGLES libraries on Android
+Filename: ./virglrenderer-android_1.3.0-4_aarch64.deb
+Size: 896
+MD5sum: 5fe5cf351645d3e79f1b945db66f87e5
+SHA1: 1075be4d9c5308357802af0702051c6ec128289e
+SHA256: a705365c607526f629439d5796a97f6fe19023e37ad2737cc28ef819dec8f57e
+
+Package: virglrenderer-bin
+Architecture: aarch64
+Installed-Size: 3112
+Maintainer: @twaik
+Version: 1.3.0-4
+Homepage: https://virgil3d.github.io/
+Breaks: virglrenderer (<< 1.3.0-2)
+Replaces: virglrenderer (<< 1.3.0-2)
+Description: Shared binaries and headers for virglrenderer/virglrenderer-android
+Filename: ./virglrenderer-bin_1.3.0-4_aarch64.deb
+Size: 555256
+MD5sum: 5e66c741b3f0332c6d8ab2bb4fe0bf66
+SHA1: 4af062a816ba98ecd3b519f07e43c1668196448e
+SHA256: 1caf642317ab2c73daf22007e75831e51ad8255f2052058383e0c7416187bb98
+
+Package: virglrenderer
+Architecture: aarch64
+Installed-Size: 28
+Maintainer: @twaik
+Version: 1.3.0-4
+Homepage: https://virgil3d.github.io/
+Depends: libdrm, libglvnd, mesa, virglrenderer-bin
+Description: A virtual 3D GPU for use inside qemu virtual machines
+Filename: ./virglrenderer_1.3.0-4_aarch64.deb
+Size: 876
+MD5sum: cb158586eb46f68b3b55c68689060be0
+SHA1: 6366e3dfeef3c5f537062cbd45fc1eb9a8fe5f51
+SHA256: 43b851e646b6d86aa600d5e52cf85f2c18dfb994b9a5c4912663a918d9251079
+
 Package: z3
 Architecture: aarch64
 Installed-Size: 56080

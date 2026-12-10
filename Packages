@@ -138,6 +138,20 @@ MD5sum: 449003c36e441d46a0550e8e31c83293
 SHA1: 1656c522c66f37e22596d9163c90238c7e252f7a
 SHA256: 2937880395b9735d484ace3db59e62a40503b1527a09e239c79cab40596b79ba
 
+Package: geth
+Architecture: aarch64
+Installed-Size: 67168
+Maintainer: @termux
+Version: 1.17.11-1
+Homepage: https://geth.ethereum.org/
+Suggests: geth-utils
+Description: Go implementation of the Ethereum protocol
+Filename: ./geth_1.17.11-1_aarch64.deb
+Size: 16591560
+MD5sum: 2cb3318d0ee33d34d92633900c09a5f1
+SHA1: 3c3b04754da91ee9347080c848c2838a66cf03bd
+SHA256: f2ebc304a4c55ca789ee8e52a77b64434cdef40f8591e6473cf3036e9b46eadb
+
 Package: graphviz-static
 Architecture: aarch64
 Installed-Size: 4176

@@ -2259,6 +2259,19 @@ MD5sum: 2a48d01dca16d2351d2ba004a9c581b4
 SHA1: 67997d6feb2a05ad21321805673b40dc17adeb59
 SHA256: 3b79ba6b35fbb01ae9331b9dbc6c82c9f9ef57f5c6da1117f1a415751ffadf68
 
+Package: shfmt
+Architecture: aarch64
+Installed-Size: 3828
+Maintainer: @termux
+Version: 3.15.0-1
+Homepage: https://github.com/mvdan/sh
+Description: A shell parser and formatter
+Filename: ./shfmt_3.15.0-1_aarch64.deb
+Size: 1120956
+MD5sum: 096290ea2793599b5475fddc0551d6a4
+SHA1: cdb333ffed241ba6c9f3ab86aa0a6d82652f7531
+SHA256: 97fe5092c7baf5a925ae82a3f5d93b3d8a34a7627ef96fd1538e19e93fa7dd17
+
 Package: simdjson
 Architecture: aarch64
 Installed-Size: 11008

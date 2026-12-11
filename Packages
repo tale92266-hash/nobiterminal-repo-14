@@ -1818,6 +1818,20 @@ MD5sum: a4215f8ee2cf4b1ed600e9b6a4f2852e
 SHA1: b70b22f0a8df517a33e72a0de9da3e027f6c28c8
 SHA256: cf2bd52626be517173572371b101d46e434c44bf229a36f344599787739642d2
 
+Package: python-pyppmd
+Architecture: aarch64
+Installed-Size: 220
+Maintainer: @termux
+Version: 2.0.0b2-1
+Homepage: https://github.com/miurahr/pyppmd
+Depends: python, python-pip
+Description: PPM compression/decompression library
+Filename: ./python-pyppmd_2.0.0b2-1_aarch64.deb
+Size: 37464
+MD5sum: 57b66a6b5932c3fb49a4263ef4ff1f8a
+SHA1: 45380f2c5a6a47e505712cf44b5e6199a4f30e6f
+SHA256: 0af8b9f460aa0e45792aba10c2b2286d6f3577c10cbdccbfdaeed215afdf53d2
+
 Package: python-sabyenc3
 Architecture: aarch64
 Installed-Size: 1192

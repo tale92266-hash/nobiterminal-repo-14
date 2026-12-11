@@ -2495,6 +2495,20 @@ MD5sum: de9997cc19372e3663efc7ebe8e35ca1
 SHA1: 5048b8a874a6ee781932ea3318179d9b4eb5781c
 SHA256: 4ae03e7a0d848371c454263bf58fe23e853b94da1e2b29d105dec77c5aa2d317
 
+Package: ttyplot
+Architecture: aarch64
+Installed-Size: 68
+Maintainer: @termux
+Version: 1.9.1-1
+Homepage: https://github.com/tenox7/ttyplot
+Depends: ncurses
+Description: A realtime plotting utility for terminal with data input from stdin
+Filename: ./ttyplot_1.9.1-1_aarch64.deb
+Size: 10728
+MD5sum: 03270ae9fcbfab6fd382924ca3553f82
+SHA1: 264eab0c775c0c1cc0aa32e04aefa7be2e2c90a8
+SHA256: dc306febb3dfc44f757a1897a467cb960d463a79742df2d1f8629677c1ff717e
+
 Package: turbo
 Architecture: aarch64
 Installed-Size: 57420
